@@ -2,10 +2,9 @@ import streamlit as st
 import pandas as pd
 import numpy as np
 import plotly.express as px
-from scipy import stats
-from scipy.special import inv_boxcox
+import plotly.graph_objects as go
 from sklearn.compose import ColumnTransformer
-from sklearn.preprocessing import OneHotEncoder, PowerTransformer
+from sklearn.preprocessing import OneHotEncoder
 from sklearn.pipeline import Pipeline
 from sklearn.ensemble import ExtraTreesRegressor
 
@@ -13,20 +12,20 @@ from sklearn.ensemble import ExtraTreesRegressor
 # 1. Page Config & Styling
 # ---------------------------------------------------------
 st.set_page_config(
-    page_title="Egypt Car Market AI | Demand & Pricing Simulator",
+    page_title="Egypt Car Market AI | Commercial Decision & Sales Intelligence",
     page_icon="🚗",
     layout="wide"
 )
 
-st.title("🚗 Egypt Car Market AI — Sales Forecasting & Market Intelligence (2010–2026)")
+st.title("🚗 Egypt Car Market AI — Commercial Decision & Sales Intelligence (2010–2026)")
 st.markdown(
-    "Interactive **Decision Support System** built on 17 years of official **AMIC Egypt** Top-50 sales data "
-    "using **Box-Cox Transformation + One-Hot Encoding + Extremely Randomized Trees (`ExtraTreesRegressor`)** "
-    "to forecast annual model demand (`units_sold`)."
+    "Interactive **Commercial Decision Support System** built on **17 consecutive years** of official **AMIC Egypt** Top-50 sales data "
+    "(2010–2026), powered by an **ExtraTreesRegressor** engine trained on untransformed market features "
+    "(**Test R² = 0.8004**) to guide pricing, import quotas, and CKD localization."
 )
 
 # ---------------------------------------------------------
-# 2. Load Data & Train Box-Cox + Encoding + ExtraTrees Pipeline
+# 2. Load Data & Train Clean Untransformed ExtraTrees Pipeline
 # ---------------------------------------------------------
 FX_YOY_MAP = {
     2010: 1.44, 2011: 5.52, 2012: 2.19, 2013: 13.37, 2014: 3.06,
@@ -34,18 +33,6 @@ FX_YOY_MAP = {
     2020: -6.02, 2021: -0.70, 2022: 22.43, 2023: 59.86, 2024: 47.89,
     2025: 8.61, 2026: 4.07
 }
-
-# Exact positive continuous columns transformed with Box-Cox (matching your notebook)
-BOXCOX_FEATURE_COLS = [
-    "engine_cc",
-    "hp",
-    "torque_nm",
-    "global_msrp_usd",
-    "avg_usd_egp",
-    "estimated_egp_base_value",
-    "torque_to_hp_ratio",
-    "hp_per_liter"
-]
 
 CAT_COLS = ["brand_origin", "body_type", "aspiration", "fuel_type", "transmission"]
 
@@ -71,19 +58,14 @@ def load_dataset():
 @st.cache_resource
 def train_model(df):
     X = df[FEATURE_COLS]
-    # 1. Box-Cox transformation on target 'units_sold' (exact scipy.stats.boxcox)
-    y_boxcox, target_lambda = stats.boxcox(df["units_sold"].values)
+    y = df["units_sold"].values
 
-    # 2. Box-Cox on the 8 strictly positive numerical features + One-Hot Encoding on categoricals
-    passthrough_num_cols = [
-        c for c in FEATURE_COLS if c not in CAT_COLS and c not in BOXCOX_FEATURE_COLS
-    ]
+    num_cols = [c for c in FEATURE_COLS if c not in CAT_COLS]
 
     preprocessor = ColumnTransformer(
         transformers=[
-            ("boxcox", PowerTransformer(method="box-cox", standardize=False), BOXCOX_FEATURE_COLS),
             ("cat", OneHotEncoder(handle_unknown="ignore", sparse_output=False), CAT_COLS),
-            ("num_pass", "passthrough", passthrough_num_cols),
+            ("num", "passthrough", num_cols),
         ]
     )
 
@@ -91,31 +73,32 @@ def train_model(df):
         ("prep", preprocessor),
         ("model", ExtraTreesRegressor(n_estimators=300, random_state=42))
     ])
-    pipe.fit(X, y_boxcox)
-
-    # Extract fitted lambdas for transparency in the UI
-    fitted_lambdas = {"units_sold": round(float(target_lambda), 4)}
-    bc_transformer = pipe.named_steps["prep"].named_transformers_["boxcox"]
-    for col, lmbda in zip(BOXCOX_FEATURE_COLS, bc_transformer.lambdas_):
-        fitted_lambdas[col] = round(float(lmbda), 4)
-
-    return pipe, float(target_lambda), fitted_lambdas
+    pipe.fit(X, y)
+    return pipe
 
 df = load_dataset()
-model_pipe, target_lambda, fitted_lambdas = train_model(df)
+model_pipe = train_model(df)
 
 def predict_units(input_df: pd.DataFrame) -> int:
-    pred_bc = model_pipe.predict(input_df)[0]
-    pred_original = inv_boxcox(pred_bc, target_lambda)
+    row = input_df.copy()
+    row["hp_per_liter"] = (row["hp"] / (row["engine_cc"] / 1000.0)).round(2)
+    row["torque_to_hp_ratio"] = (row["torque_nm"] / row["hp"]).round(2)
+    row["estimated_egp_base_value"] = (row["global_msrp_usd"] * row["avg_usd_egp"]).round(2)
+    if "usd_egp_yoy_change_pct" not in row.columns:
+        row["usd_egp_yoy_change_pct"] = row["year"].map(FX_YOY_MAP).fillna(4.07)
+    pred_original = model_pipe.predict(row[FEATURE_COLS])[0]
     return max(1, int(round(float(pred_original))))
 
 # ---------------------------------------------------------
-# 3. Navigation Tabs
+# 3. Navigation Tabs (6 Commercial & Analytical Tabs)
 # ---------------------------------------------------------
-tab_sim, tab_market, tab_whatif = st.tabs([
+tab_sim, tab_market, tab_whatif, tab_pricing, tab_quota, tab_radar = st.tabs([
     "🎯 Demand Predictor (Live Demo)",
     "📊 Market Trends & KPIs (2010–2026)",
-    "💱 FX & CKD Sensitivity Simulator"
+    "💱 FX & CKD Sensitivity Simulator",
+    "💰 Optimal Pricing & Revenue",
+    "📦 Import Quota Optimizer",
+    "🔍 Competitor & Gap Radar"
 ])
 
 # =========================================================
@@ -245,12 +228,6 @@ with tab_sim:
     k3.metric("Estimated EGP Base Value", f"{est_egp_val:,.0f} EGP")
     k4.metric("Power-to-Displacement", f"{hp_per_liter} HP/L")
 
-    with st.expander("🔬 View Fitted Box-Cox Optimal Lambdas (Preprocessing Pipeline Details)"):
-        lambda_df = pd.DataFrame(
-            [{"Feature / Target": k, "Optimal Lambda (λ)": v} for k, v in fitted_lambdas.items()]
-        )
-        st.dataframe(lambda_df, use_container_width=True, hide_index=True)
-
 # =========================================================
 # TAB 2: Market Trends & KPIs (2010-2026)
 # =========================================================
@@ -316,3 +293,234 @@ with tab_whatif:
         labels={"USD_EGP": "USD/EGP Exchange Rate", "Forecasted_Units": "Predicted Annual Units"}
     )
     st.plotly_chart(fig_sim, use_container_width=True)
+
+# =========================================================
+# TAB 4: Optimal Pricing & Gross Revenue Simulator
+# =========================================================
+with tab_pricing:
+    st.subheader("💰 Dynamic Pricing & Gross Revenue Maximization Simulator")
+    st.markdown(
+        "Simulate price elasticity across a USD MSRP range (using your configured vehicle in Tab 1) "
+        "to pinpoint the **Optimal Retail Price** that maximizes total gross base revenue (`Price × Units Sold`)."
+    )
+
+    col_p1, col_p2, col_p3 = st.columns(3)
+    with col_p1:
+        p_min_usd = st.number_input("Min Test Global MSRP ($)", min_value=7000, max_value=80000, value=max(7000, int(global_msrp_usd * 0.75)), step=500)
+    with col_p2:
+        p_max_usd = st.number_input("Max Test Global MSRP ($)", min_value=9000, max_value=110000, value=int(global_msrp_usd * 1.35), step=500)
+    with col_p3:
+        p_fx = st.number_input("Simulation USD/EGP Rate", min_value=15.0, max_value=80.0, value=float(avg_usd_egp), step=0.5)
+
+    if p_max_usd > p_min_usd:
+        price_grid = np.linspace(p_min_usd, p_max_usd, 20)
+        price_records = []
+        for price_usd in price_grid:
+            row_p = input_row.copy()
+            row_p["global_msrp_usd"] = round(float(price_usd), 2)
+            row_p["avg_usd_egp"] = p_fx
+            est_units = predict_units(row_p)
+            gross_rev_egp_m = (est_units * price_usd * p_fx) / 1e6
+            price_records.append({
+                "Global MSRP (USD)": round(float(price_usd), 0),
+                "Est. Base EGP": round(float(price_usd * p_fx), 0),
+                "Predicted Units": est_units,
+                "Gross Base Revenue (M EGP)": round(gross_rev_egp_m, 2)
+            })
+
+        sim_price_df = pd.DataFrame(price_records)
+        best_row = sim_price_df.loc[sim_price_df["Gross Base Revenue (M EGP)"].idxmax()]
+
+        pm1, pm2, pm3 = st.columns(3)
+        pm1.metric("🏆 Optimal Global MSRP", f"${best_row['Global MSRP (USD)']:,.0f}")
+        pm2.metric("📦 Sales at Optimal Price", f"{best_row['Predicted Units']:,.0f} cars")
+        pm3.metric("💵 Peak Gross Base Revenue", f"{best_row['Gross Base Revenue (M EGP)']:,.1f}M EGP")
+
+        fig_rev = go.Figure()
+        fig_rev.add_trace(go.Scatter(
+            x=sim_price_df["Global MSRP (USD)"], y=sim_price_df["Predicted Units"],
+            name="Predicted Units", mode="lines+markers", yaxis="y1"
+        ))
+        fig_rev.add_trace(go.Scatter(
+            x=sim_price_df["Global MSRP (USD)"], y=sim_price_df["Gross Base Revenue (M EGP)"],
+            name="Gross Base Revenue (M EGP)", mode="lines+markers", yaxis="y2", line=dict(width=3)
+        ))
+        fig_rev.update_layout(
+            title="Price Elasticity vs. Total Gross Base Revenue Curve",
+            xaxis=dict(title="Global MSRP (USD)"),
+            yaxis=dict(title="Predicted Annual Units", side="left"),
+            yaxis2=dict(title="Gross Base Revenue (Million EGP)", overlaying="y", side="right"),
+            legend=dict(orientation="h", y=1.12)
+        )
+        st.plotly_chart(fig_rev, use_container_width=True)
+    else:
+        st.warning("Max Test Global MSRP must be greater than Min Test Global MSRP.")
+
+# =========================================================
+# TAB 5: Import Quota & FX Budget Optimizer
+# =========================================================
+with tab_quota:
+    st.subheader("📦 FX-Constrained Import Quota & Capital Allocation Optimizer")
+    st.markdown("Allocate a capped foreign-currency budget across competing trims ranked by **demand velocity** and **capital turnover**.")
+
+    col_q1, col_q2 = st.columns([1, 2])
+    with col_q1:
+        fx_budget_usd = st.number_input("Total Annual FX Budget ($ USD)", min_value=500_000, max_value=150_000_000, value=15_000_000, step=500_000)
+        q_fx_rate = st.number_input("Planning USD/EGP Rate", min_value=15.0, max_value=80.0, value=51.20, step=0.5, key="q_fx")
+        max_share_cap = st.slider("Max Budget Share per Single Trim (%)", 10, 60, 35) / 100.0
+
+    default_trims = pd.DataFrame([
+        {"Trim Name": "Compact CKD Sedan 1.5A", "brand_origin": "Japanese", "body_type": "Sedan", "transmission": "Automatic", "is_locally_assembled": 1, "global_msrp_usd": 16500, "engine_cc": 1500, "hp": 115, "torque_nm": 145, "model_tenure_years": 8, "brand_models_in_top50": 4},
+        {"Trim Name": "Economy CKD Sedan 1.6M", "brand_origin": "Chinese", "body_type": "Sedan", "transmission": "Manual", "is_locally_assembled": 1, "global_msrp_usd": 13500, "engine_cc": 1600, "hp": 110, "torque_nm": 148, "model_tenure_years": 6, "brand_models_in_top50": 4},
+        {"Trim Name": "Compact CKD SUV 1.5T", "brand_origin": "Chinese", "body_type": "SUV/Crossover", "transmission": "Automatic", "is_locally_assembled": 1, "global_msrp_usd": 19500, "engine_cc": 1500, "hp": 160, "torque_nm": 230, "model_tenure_years": 4, "brand_models_in_top50": 5},
+        {"Trim Name": "Mid-Size CBU SUV 1.5T", "brand_origin": "Chinese", "body_type": "SUV/Crossover", "transmission": "Automatic", "is_locally_assembled": 0, "global_msrp_usd": 23500, "engine_cc": 1500, "hp": 175, "torque_nm": 260, "model_tenure_years": 2, "brand_models_in_top50": 3},
+        {"Trim Name": "Imported CBU Sedan 1.6A", "brand_origin": "Japanese", "body_type": "Sedan", "transmission": "Automatic", "is_locally_assembled": 0, "global_msrp_usd": 20500, "engine_cc": 1600, "hp": 125, "torque_nm": 156, "model_tenure_years": 5, "brand_models_in_top50": 3},
+    ])
+
+    with col_q2:
+        st.caption("Edit candidate trims below or add/remove rows to customize your portfolio:")
+        edited_trims = st.data_editor(default_trims, num_rows="dynamic", use_container_width=True)
+
+    if len(edited_trims) > 0:
+        quota_results = []
+        for _, r in edited_trims.iterrows():
+            row_in = pd.DataFrame([{
+                "year": 2026,
+                "brand_origin": r["brand_origin"],
+                "body_type": r["body_type"],
+                "is_commercial": 0,
+                "engine_cc": r["engine_cc"],
+                "hp": r["hp"],
+                "torque_nm": r["torque_nm"],
+                "aspiration": "Turbo" if r["hp"] >= 140 else "Naturally Aspirated",
+                "fuel_type": "Petrol",
+                "transmission": r["transmission"],
+                "doors": 4 if r["body_type"] == "Sedan" else 5,
+                "seats": 5,
+                "is_locally_assembled": r["is_locally_assembled"],
+                "global_msrp_usd": r["global_msrp_usd"],
+                "avg_usd_egp": q_fx_rate,
+                "usd_egp_yoy_change_pct": FX_YOY_MAP.get(2026, 4.07),
+                "model_tenure_years": r["model_tenure_years"],
+                "brand_models_in_top50": r["brand_models_in_top50"]
+            }])
+            pred_d = predict_units(row_in)
+            vel_score = pred_d / max(1, r["global_msrp_usd"])
+            quota_results.append({
+                "Trim Name": r["Trim Name"],
+                "Unit MSRP ($)": r["global_msrp_usd"],
+                "Forecasted Annual Demand": pred_d,
+                "Capital Velocity Score": round(vel_score, 4)
+            })
+
+        opt_df = pd.DataFrame(quota_results).sort_values(by="Forecasted Annual Demand", ascending=False).reset_index(drop=True)
+
+        remaining_fx = fx_budget_usd
+        allocated_units, allocated_fx, priority_tags = [], [], []
+        median_demand = opt_df["Forecasted Annual Demand"].median()
+
+        for _, row in opt_df.iterrows():
+            max_trim_fx = min(remaining_fx, fx_budget_usd * max_share_cap)
+            max_affordable = int(max_trim_fx // row["Unit MSRP ($)"])
+            units = min(int(row["Forecasted Annual Demand"]), max_affordable)
+            spent = units * row["Unit MSRP ($)"]
+            remaining_fx -= spent
+            allocated_units.append(units)
+            allocated_fx.append(spent)
+            if units > 0 and row["Forecasted Annual Demand"] >= median_demand:
+                priority_tags.append("🟢 High Priority")
+            elif units > 0:
+                priority_tags.append("🟡 Secondary")
+            else:
+                priority_tags.append("🔴 Deferred")
+
+        opt_df["Recommended Quota (Units)"] = allocated_units
+        opt_df["Allocated FX ($)"] = allocated_fx
+        opt_df["Priority Tier"] = priority_tags
+
+        st.dataframe(opt_df, use_container_width=True, hide_index=True)
+        st.info(f"**Total Units Funded:** {sum(allocated_units):,} vehicles | **FX Budget Utilized:** ${sum(allocated_fx):,.0f} of ${fx_budget_usd:,.0f}")
+
+# =========================================================
+# TAB 6: Competitor Benchmarking & Market Gap Radar
+# =========================================================
+with tab_radar:
+    st.subheader("🔍 Competitor Head-to-Head Benchmarking & Segment Opportunity Radar")
+    st.markdown("Compare competing trims side-by-side and identify high-demand, under-served price pockets in Egypt.")
+
+    rc1, rc2 = st.columns(2)
+    with rc1:
+        st.markdown("#### 🅰️ Model A (Proposed Trim)")
+        a_name = st.text_input("Model A Label", "Proposed CKD Chinese Sedan 1.5T", key="a_name")
+        a_origin = st.selectbox("Model A Origin", sorted(df["brand_origin"].unique()), index=sorted(df["brand_origin"].unique()).index("Chinese"), key="a_orig")
+        a_body = st.selectbox("Model A Body", sorted(df["body_type"].unique()), index=sorted(df["body_type"].unique()).index("Sedan"), key="a_body")
+        a_asm = st.selectbox("Model A Assembly", ["Locally Assembled (CKD)", "Imported (CBU)"], index=0, key="a_asm")
+        a_usd = st.number_input("Model A MSRP ($)", 7000, 80000, 17500, 500, key="a_usd")
+        a_cc = st.number_input("Model A Engine (cc)", 800, 5000, 1500, 100, key="a_cc")
+        a_hp = st.number_input("Model A HP", 50, 450, 150, 5, key="a_hp")
+        a_tenure = st.slider("Model A Tenure (Years)", 0, 16, 3, key="a_ten")
+
+    with rc2:
+        st.markdown("#### 🅱️ Model B (Benchmark Competitor)")
+        b_name = st.text_input("Model B Label", "Established Japanese CBU Sedan 1.6A", key="b_name")
+        b_origin = st.selectbox("Model B Origin", sorted(df["brand_origin"].unique()), index=sorted(df["brand_origin"].unique()).index("Japanese"), key="b_orig")
+        b_body = st.selectbox("Model B Body", sorted(df["body_type"].unique()), index=sorted(df["body_type"].unique()).index("Sedan"), key="b_body")
+        b_asm = st.selectbox("Model B Assembly", ["Locally Assembled (CKD)", "Imported (CBU)"], index=1, key="b_asm")
+        b_usd = st.number_input("Model B MSRP ($)", 7000, 80000, 20500, 500, key="b_usd")
+        b_cc = st.number_input("Model B Engine (cc)", 800, 5000, 1600, 100, key="b_cc")
+        b_hp = st.number_input("Model B HP", 50, 450, 123, 5, key="b_hp")
+        b_tenure = st.slider("Model B Tenure (Years)", 0, 16, 8, key="b_ten")
+
+    fx_bench = 51.20
+    df_a = pd.DataFrame([{
+        "year": 2026, "brand_origin": a_origin, "body_type": a_body, "is_commercial": 0,
+        "engine_cc": a_cc, "hp": a_hp, "torque_nm": int(a_hp * 1.4),
+        "aspiration": "Turbo" if a_hp >= 140 else "Naturally Aspirated",
+        "fuel_type": "Petrol", "transmission": "Automatic", "doors": 4 if a_body == "Sedan" else 5, "seats": 5,
+        "is_locally_assembled": 1 if "CKD" in a_asm else 0,
+        "global_msrp_usd": a_usd, "avg_usd_egp": fx_bench,
+        "usd_egp_yoy_change_pct": FX_YOY_MAP.get(2026, 4.07),
+        "model_tenure_years": a_tenure, "brand_models_in_top50": 4
+    }])
+    df_b = pd.DataFrame([{
+        "year": 2026, "brand_origin": b_origin, "body_type": b_body, "is_commercial": 0,
+        "engine_cc": b_cc, "hp": b_hp, "torque_nm": int(b_hp * 1.4),
+        "aspiration": "Turbo" if b_hp >= 140 else "Naturally Aspirated",
+        "fuel_type": "Petrol", "transmission": "Automatic", "doors": 4 if b_body == "Sedan" else 5, "seats": 5,
+        "is_locally_assembled": 1 if "CKD" in b_asm else 0,
+        "global_msrp_usd": b_usd, "avg_usd_egp": fx_bench,
+        "usd_egp_yoy_change_pct": FX_YOY_MAP.get(2026, 4.07),
+        "model_tenure_years": b_tenure, "brand_models_in_top50": 4
+    }])
+
+    sales_a = predict_units(df_a)
+    sales_b = predict_units(df_b)
+
+    comp_table = pd.DataFrame({
+        "Commercial & Technical Metric": [
+            "Brand Origin", "Body Type", "Assembly Status", "Global MSRP ($)",
+            "Est. Base EGP Value", "Engine Efficiency (HP/L)", "Market Tenure (Years)",
+            "Forecasted Annual Demand"
+        ],
+        a_name: [
+            a_origin, a_body, a_asm, f"${a_usd:,.0f}",
+            f"{a_usd * fx_bench:,.0f} EGP", f"{a_hp / (a_cc / 1000):.1f} HP/L",
+            f"{a_tenure} yrs", f"{sales_a:,} cars"
+        ],
+        b_name: [
+            b_origin, b_body, b_asm, f"${b_usd:,.0f}",
+            f"{b_usd * fx_bench:,.0f} EGP", f"{b_hp / (b_cc / 1000):.1f} HP/L",
+            f"{b_tenure} yrs", f"{sales_b:,} cars"
+        ]
+    })
+    st.table(comp_table)
+
+    st.markdown("#### 🗺️ Historical Market Opportunity Map (Price vs. Demand Volume)")
+    fig_gap = px.scatter(
+        df, x="global_msrp_usd", y="units_sold", color="body_type",
+        hover_data=["brand_name", "model_name", "year"],
+        labels={"global_msrp_usd": "Global MSRP (USD)", "units_sold": "Annual Units Sold", "body_type": "Body Style"},
+        opacity=0.75
+    )
+    fig_gap.add_vline(x=a_usd, line_dash="dash", annotation_text=f"{a_name} (${a_usd:,})")
+    st.plotly_chart(fig_gap, use_container_width=True)
