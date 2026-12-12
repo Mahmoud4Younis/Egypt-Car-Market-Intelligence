@@ -1,0 +1,851 @@
+year,brand_name,model_name,units_sold,brand_origin,body_type,is_commercial,engine_cc,hp,torque_nm,aspiration,fuel_type,transmission,doors,seats,is_locally_assembled,global_msrp_usd,avg_usd_egp
+2010,Hyundai,Hyundai Accent,33386,Korean,Sedan,0,1600,125,156,Naturally Aspirated,Petrol,Automatic,4,5,1,13200,5.62
+2010,Chevrolet,Chevrolet S-10 Pickup,19497,American,Pickup,1,2500,79,176,Naturally Aspirated,Diesel,Manual,2,2,1,17500,5.62
+2010,Chevrolet,Chevrolet Lanos,17011,American,Sedan,0,1500,86,133,Naturally Aspirated,Petrol,Manual,4,5,1,9500,5.62
+2010,Hyundai,Hyundai Avante,10656,Korean,Sedan,0,1600,121,156,Naturally Aspirated,Petrol,Automatic,4,5,1,14845,5.62
+2010,Nissan,Nissan Sunny,9352,Japanese,Sedan,0,1500,108,134,Naturally Aspirated,Petrol,Automatic,4,5,1,11990,5.62
+2010,Kia,Kia Cerato,9286,Korean,Sedan,0,1600,130,157,Naturally Aspirated,Petrol,Automatic,4,5,0,14500,5.62
+2010,Kia,Kia Carens,8063,Korean,MPV,0,1600,135,165,Naturally Aspirated,Petrol,Automatic,5,7,0,17995,5.62
+2010,Chevrolet,Chevrolet Aveo,7530,American,Sedan,0,1500,86,132,Naturally Aspirated,Petrol,Automatic,4,5,1,11965,5.62
+2010,Chevrolet,Chevrolet Optra,7103,American,Sedan,0,1500,110,146,Naturally Aspirated,Petrol,Automatic,4,5,1,13500,5.62
+2010,Dacia,Dacia Logan,6482,European,Sedan,0,1600,90,128,Naturally Aspirated,Petrol,Manual,4,5,0,9900,5.62
+2010,Chevrolet,Chevrolet Cruze,5872,American,Sedan,0,1600,116,155,Naturally Aspirated,Petrol,Automatic,4,5,0,16275,5.62
+2010,Skoda,Skoda Octavia,4706,European,Sedan,0,1400,150,250,Turbo,Petrol,Automatic,5,5,0,19500,5.62
+2010,Chery,Chery Tiggo (T11),4577,Chinese,SUV/Crossover,0,1600,126,160,Naturally Aspirated,Petrol,Automatic,5,5,1,12200,5.62
+2010,Chery,Chery A5,3845,Chinese,Sedan,0,1600,119,147,Naturally Aspirated,Petrol,Manual,4,5,1,10500,5.62
+2010,Toyota,Toyota Hilux,3304,Japanese,Pickup,1,2500,102,260,Turbo,Diesel,Manual,2,2,0,19500,5.62
+2010,Hyundai,Hyundai Lavita,3096,Korean,MPV,0,1600,103,141,Naturally Aspirated,Petrol,Automatic,5,5,0,14500,5.62
+2010,Toyota,Toyota HiAce,3086,Japanese,Van/Microbus,1,2500,102,260,Turbo,Diesel,Manual,4,14,0,24500,5.62
+2010,Chery,Chery A1,3041,Chinese,Hatchback,0,1300,83,114,Naturally Aspirated,Petrol,Manual,5,5,1,7800,5.62
+2010,Suzuki,Suzuki Alto,2968,Japanese,Hatchback,0,800,47,68,Naturally Aspirated,Petrol,Manual,5,4,0,7500,5.62
+2010,Kia,Kia Picanto,2379,Korean,Hatchback,0,1200,87,120,Naturally Aspirated,Petrol,Automatic,5,5,0,10200,5.62
+2010,Mercedes-Benz,Mercedes-Benz C-Class,2367,European,Sedan,0,1600,156,250,Turbo,Petrol,Automatic,4,5,1,33600,5.62
+2010,Toyota,Toyota Corolla,2294,Japanese,Sedan,0,1600,121,154,Naturally Aspirated,Petrol,Automatic,4,5,0,15450,5.62
+2010,Hyundai,Hyundai Click,2233,Korean,Hatchback,0,1400,97,125,Naturally Aspirated,Petrol,Automatic,5,5,0,11800,5.62
+2010,Daihatsu,Daihatsu Terios,2072,Japanese,SUV/Crossover,0,1500,105,140,Naturally Aspirated,Petrol,Automatic,5,5,0,16500,5.62
+2010,Brilliance,Brilliance M2 (BS4),2065,Chinese,Sedan,0,1600,100,138,Naturally Aspirated,Petrol,Automatic,4,5,1,12800,5.62
+2010,Hyundai,Hyundai i10,1929,Korean,Hatchback,0,1100,69,99,Naturally Aspirated,Petrol,Automatic,5,5,0,10200,5.62
+2010,BMW,BMW 3-Series,1838,European,Sedan,0,1600,170,250,Turbo,Petrol,Automatic,4,5,1,33150,5.62
+2010,Renault,Renault Fluence,1799,European,Sedan,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,4,5,0,17200,5.62
+2010,Fiat,Fiat Punto,1736,European,Hatchback,0,1400,77,115,Naturally Aspirated,Petrol,Manual,5,5,0,13500,5.62
+2010,Volkswagen,Volkswagen Jetta,1657,European,Sedan,0,1600,105,148,Naturally Aspirated,Petrol,Automatic,4,5,0,17735,5.62
+2010,Mercedes-Benz,Mercedes-Benz E-Class,1636,European,Sedan,0,2000,184,300,Turbo,Petrol,Automatic,4,5,1,48600,5.62
+2010,Kia,Kia Rio,1609,Korean,Sedan,0,1400,107,135,Naturally Aspirated,Petrol,Automatic,4,5,0,11895,5.62
+2010,Volkswagen,Volkswagen Passat,1598,European,Sedan,0,1400,122,210,Turbo,Petrol,Automatic,4,5,0,26850,5.62
+2010,Proton,Proton Persona,1418,Malaysian,Sedan,0,1600,110,148,Naturally Aspirated,Petrol,Automatic,4,5,0,13200,5.62
+2010,Jinbei,Jinbei Granse,1290,Chinese,Van/Microbus,1,2400,138,217,Naturally Aspirated,Petrol,Manual,4,11,1,15500,5.62
+2010,Mitsubishi,Mitsubishi Lancer,1225,Japanese,Sedan,0,1600,117,154,Naturally Aspirated,Petrol,Automatic,4,5,0,14790,5.62
+2010,Chery,Chery M11 (A3),1198,Chinese,Sedan,0,1600,119,147,Naturally Aspirated,Petrol,Manual,4,5,1,11200,5.62
+2010,Nissan,Nissan Caravan,1186,Japanese,Van/Microbus,1,2500,129,356,Turbo,Diesel,Manual,4,14,0,23500,5.62
+2010,Chevrolet,Chevrolet Spark,1120,American,Hatchback,0,1000,68,93,Naturally Aspirated,Petrol,Manual,5,5,0,10500,5.62
+2010,Jeep,Jeep Cherokee,1104,American,SUV/Crossover,0,3700,210,319,Naturally Aspirated,Petrol,Automatic,5,5,1,23255,5.62
+2010,Proton,Proton Saga,989,Malaysian,Sedan,0,1300,94,120,Naturally Aspirated,Petrol,Automatic,4,5,0,10500,5.62
+2010,Honda,Honda Civic,956,Japanese,Sedan,0,1600,123,151,Naturally Aspirated,Petrol,Automatic,4,5,0,15655,5.62
+2010,Jeep,Jeep Wrangler,950,American,SUV/Crossover,0,3600,285,353,Naturally Aspirated,Petrol,Automatic,5,5,1,21915,5.62
+2010,Mazda,Mazda 3,786,Japanese,Sedan,0,1600,105,145,Naturally Aspirated,Petrol,Automatic,4,5,0,15495,5.62
+2010,Nissan,Nissan Tiida,742,Japanese,Hatchback,0,1600,110,153,Naturally Aspirated,Petrol,Automatic,5,5,0,13800,5.62
+2010,Seat,Seat Ibiza,623,European,Hatchback,0,1600,110,155,Naturally Aspirated,Petrol,Automatic,5,5,0,15200,5.62
+2010,Peugeot,Peugeot 308,555,European,Hatchback,0,1600,120,160,Naturally Aspirated,Petrol,Automatic,5,5,0,18500,5.62
+2010,Volkswagen,Volkswagen Golf,555,European,Hatchback,0,1400,140,250,Turbo,Petrol,Automatic,5,5,0,17620,5.62
+2010,BMW,BMW 5-Series,551,European,Sedan,0,2000,184,270,Turbo,Petrol,Automatic,4,5,1,44550,5.62
+2010,Hyundai,Hyundai Sonata,537,Korean,Sedan,0,2000,165,198,Naturally Aspirated,Petrol,Automatic,4,5,0,19195,5.62
+2011,Hyundai,Hyundai Accent,26106,Korean,Sedan,0,1600,125,156,Naturally Aspirated,Petrol,Automatic,4,5,1,13698,5.93
+2011,Chevrolet,Chevrolet T-Series,13789,American,Pickup,1,2500,79,176,Naturally Aspirated,Diesel,Manual,2,2,1,16200,5.93
+2011,Hyundai,Hyundai Avante,13491,Korean,Sedan,0,1600,121,156,Naturally Aspirated,Petrol,Automatic,4,5,1,15645,5.93
+2011,Chevrolet,Chevrolet Lanos,10475,American,Sedan,0,1500,86,133,Naturally Aspirated,Petrol,Manual,4,5,1,9650,5.93
+2011,Chevrolet,Chevrolet Aveo,6629,American,Sedan,0,1500,86,132,Naturally Aspirated,Petrol,Automatic,4,5,1,12132,5.93
+2011,Chevrolet,Chevrolet N-Series,6523,American,Truck/Bus,1,4300,115,285,Naturally Aspirated,Diesel,Manual,2,3,1,24500,5.93
+2011,Kia,Kia Carens,5045,Korean,MPV,0,1600,135,165,Naturally Aspirated,Petrol,Automatic,5,7,0,18248,5.93
+2011,Chevrolet,Chevrolet Optra,4466,American,Sedan,0,1500,110,146,Naturally Aspirated,Petrol,Automatic,4,5,1,13700,5.93
+2011,Nissan,Nissan Sunny,4224,Japanese,Sedan,0,1500,108,134,Naturally Aspirated,Petrol,Automatic,4,5,1,12300,5.93
+2011,Renault,Renault Logan,4171,European,Sedan,0,1600,90,128,Naturally Aspirated,Petrol,Manual,4,5,0,10300,5.93
+2011,Kia,Kia Cerato,3655,Korean,Sedan,0,1600,130,157,Naturally Aspirated,Petrol,Automatic,4,5,0,14900,5.93
+2011,Suzuki,Suzuki Carry,3441,Japanese,Pickup,1,1000,45,74,Naturally Aspirated,Petrol,Manual,2,2,1,8300,5.93
+2011,Toyota,Toyota Hilux,3354,Japanese,Pickup,1,2500,102,260,Turbo,Diesel,Manual,2,2,0,19850,5.93
+2011,Speranza Motors,Speranza Motors Tiggo,3326,Chinese,SUV/Crossover,0,1600,118,147,Naturally Aspirated,Petrol,Manual,5,5,1,12000,5.93
+2011,Toyota,Toyota Corolla,2999,Japanese,Sedan,0,1600,121,154,Naturally Aspirated,Petrol,Automatic,4,5,0,15790,5.93
+2011,King Long,King Long SXQ6500,2795,Chinese,Van/Microbus,1,2200,102,193,Naturally Aspirated,Petrol,Manual,4,14,0,14000,5.93
+2011,Speranza Motors,Speranza Motors A113,2606,Chinese,Hatchback,0,1300,83,114,Naturally Aspirated,Petrol,Manual,5,5,1,7800,5.93
+2011,Mitsubishi,Mitsubishi Lancer,2575,Japanese,Sedan,0,1600,117,154,Naturally Aspirated,Petrol,Automatic,4,5,0,15242,5.93
+2011,Toyota,Toyota HiAce,2413,Japanese,Van/Microbus,1,2500,102,260,Turbo,Diesel,Manual,4,14,0,24900,5.93
+2011,Speranza Motors,Speranza Motors A516,2184,Chinese,Sedan,0,1600,119,147,Naturally Aspirated,Petrol,Manual,4,5,1,10600,5.93
+2011,Skoda,Skoda Octavia,2143,European,Sedan,0,1400,150,250,Turbo,Petrol,Automatic,5,5,0,19850,5.93
+2011,Nissan,Nissan Pickup,2013,Japanese,Pickup,1,2500,133,304,Turbo,Diesel,Manual,2,2,1,17200,5.93
+2011,Suzuki,Suzuki Alto,1844,Japanese,Hatchback,0,800,47,68,Naturally Aspirated,Petrol,Manual,5,4,0,7650,5.93
+2011,Renault,Renault Fluence,1717,European,Sedan,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,4,5,0,17400,5.93
+2011,Mercedes-Benz,Mercedes-Benz C-Class,1672,European,Sedan,0,1600,156,250,Turbo,Petrol,Automatic,4,5,1,35500,5.93
+2011,Chevrolet,Chevrolet Cruze,1670,American,Sedan,0,1600,116,155,Naturally Aspirated,Petrol,Automatic,4,5,0,16538,5.93
+2011,Daihatsu,Daihatsu Terios,1385,Japanese,SUV/Crossover,0,1500,105,140,Naturally Aspirated,Petrol,Automatic,5,5,0,16750,5.93
+2011,Volkswagen,Volkswagen Passat,1369,European,Sedan,0,1400,122,210,Turbo,Petrol,Automatic,4,5,0,23400,5.93
+2011,Kia,Kia Picanto,1195,Korean,Hatchback,0,1200,87,120,Naturally Aspirated,Petrol,Automatic,5,5,0,10700,5.93
+2011,Hyundai,Hyundai i10,1097,Korean,Hatchback,0,1100,69,99,Naturally Aspirated,Petrol,Automatic,5,5,0,10400,5.93
+2011,Renault,Renault Sandero,932,European,Hatchback,0,1600,110,148,Naturally Aspirated,Petrol,Automatic,5,5,0,10600,5.93
+2011,Jeep,Jeep Cherokee,917,American,SUV/Crossover,0,3700,210,319,Naturally Aspirated,Petrol,Automatic,5,5,1,23325,5.93
+2011,BMW,BMW 3-Series,827,European,Sedan,0,1600,170,250,Turbo,Petrol,Automatic,4,5,1,33800,5.93
+2011,Kia,Kia Sportage,808,Korean,SUV/Crossover,0,1600,140,168,Naturally Aspirated,Petrol,Automatic,5,5,0,18200,5.93
+2011,Renault,Renault Duster,800,European,SUV/Crossover,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,5,5,0,14200,5.93
+2011,Volkswagen,Volkswagen Jetta,787,European,Sedan,0,1600,105,148,Naturally Aspirated,Petrol,Automatic,4,5,0,17115,5.93
+2011,Chery,Chery M11 (A3),741,Chinese,Sedan,0,1600,119,147,Naturally Aspirated,Petrol,Manual,4,5,1,11400,5.93
+2011,Renault,Renault Scala,698,European,Sedan,0,1600,107,150,Naturally Aspirated,Petrol,Automatic,4,5,0,13500,5.93
+2011,Mercedes-Benz,Mercedes-Benz E-Class,679,European,Sedan,0,2000,184,300,Turbo,Petrol,Automatic,4,5,1,49500,5.93
+2011,Fiat,Fiat Punto,662,European,Hatchback,0,1400,77,115,Naturally Aspirated,Petrol,Manual,5,5,0,13700,5.93
+2011,Chevrolet,Chevrolet Spark,635,American,Hatchback,0,1000,68,93,Naturally Aspirated,Petrol,Manual,5,5,0,11372,5.93
+2011,Hyundai,Hyundai Lavita,632,Korean,MPV,0,1600,103,141,Naturally Aspirated,Petrol,Automatic,5,5,0,14700,5.93
+2011,Jeep,Jeep Wrangler,602,American,SUV/Crossover,0,3600,285,353,Naturally Aspirated,Petrol,Automatic,5,5,1,21980,5.93
+2011,Chevrolet,Chevrolet N200,550,American,Van/Microbus,1,1200,82,108,Naturally Aspirated,Petrol,Manual,5,8,0,8200,5.93
+2011,JMC,JMC Boarding,544,Chinese,Pickup,1,2800,92,210,Turbo,Diesel,Manual,2,2,1,12800,5.93
+2011,Proton,Proton Saga,520,Malaysian,Sedan,0,1300,94,120,Naturally Aspirated,Petrol,Automatic,4,5,0,10750,5.93
+2011,Mazda,Mazda 3,505,Japanese,Sedan,0,1600,105,145,Naturally Aspirated,Petrol,Automatic,4,5,0,15800,5.93
+2011,BMW,BMW X1,501,European,SUV/Crossover,0,2000,150,200,Naturally Aspirated,Petrol,Automatic,5,5,1,33500,5.93
+2011,Hyundai,Hyundai Click,498,Korean,Hatchback,0,1400,97,125,Naturally Aspirated,Petrol,Automatic,5,5,0,12000,5.93
+2011,Peugeot,Peugeot 308,466,European,Hatchback,0,1600,120,160,Naturally Aspirated,Petrol,Automatic,5,5,0,18800,5.93
+2012,Hyundai,Hyundai Accent,27670,Korean,Sedan,0,1600,125,156,Naturally Aspirated,Petrol,Automatic,4,5,1,14195,6.06
+2012,Chevrolet,Chevrolet T-Series,18711,American,Pickup,1,2500,79,176,Naturally Aspirated,Diesel,Manual,2,2,1,16500,6.06
+2012,Chevrolet,Chevrolet Lanos,11349,American,Sedan,0,1500,86,133,Naturally Aspirated,Petrol,Manual,4,5,1,9800,6.06
+2012,Hyundai,Hyundai Avante,9786,Korean,Sedan,0,1600,121,156,Naturally Aspirated,Petrol,Automatic,4,5,1,16445,6.06
+2012,Chevrolet,Chevrolet Aveo,9098,American,Sedan,0,1500,86,132,Naturally Aspirated,Petrol,Automatic,4,5,1,12300,6.06
+2012,Renault,Renault Logan,5086,European,Sedan,0,1600,90,128,Naturally Aspirated,Petrol,Manual,4,5,0,10500,6.06
+2012,Suzuki,Suzuki Carry,4695,Japanese,Pickup,1,1000,45,74,Naturally Aspirated,Petrol,Manual,2,2,1,8500,6.06
+2012,Skoda,Skoda Octavia,4632,European,Sedan,0,1400,150,250,Turbo,Petrol,Automatic,5,5,0,20200,6.06
+2012,Kia,Kia Carens,4535,Korean,MPV,0,1600,135,165,Naturally Aspirated,Petrol,Automatic,5,7,0,18500,6.06
+2012,Mitsubishi,Mitsubishi Lancer,4442,Japanese,Sedan,0,1600,117,154,Naturally Aspirated,Petrol,Automatic,4,5,0,15695,6.06
+2012,Toyota,Toyota Hilux,4274,Japanese,Pickup,1,2500,102,260,Turbo,Diesel,Manual,2,2,0,20200,6.06
+2012,Kia,Kia Cerato,4160,Korean,Sedan,0,1600,130,157,Naturally Aspirated,Petrol,Automatic,4,5,0,15300,6.06
+2012,Toyota,Toyota Corolla,4096,Japanese,Sedan,0,1600,121,154,Naturally Aspirated,Petrol,Automatic,4,5,0,16130,6.06
+2012,Kia,Kia Sportage,3335,Korean,SUV/Crossover,0,1600,140,168,Naturally Aspirated,Petrol,Automatic,5,5,0,18500,6.06
+2012,Renault,Renault Sandero,2763,European,Hatchback,0,1600,110,148,Naturally Aspirated,Petrol,Automatic,5,5,0,10800,6.06
+2012,Speranza Motors,Speranza Motors Tiggo,2522,Chinese,SUV/Crossover,0,1600,118,147,Naturally Aspirated,Petrol,Manual,5,5,1,12200,6.06
+2012,Chevrolet,Chevrolet Optra,2480,American,Sedan,0,1500,110,146,Naturally Aspirated,Petrol,Automatic,4,5,1,13900,6.06
+2012,Suzuki,Suzuki Alto,2440,Japanese,Hatchback,0,800,47,68,Naturally Aspirated,Petrol,Manual,5,4,0,7800,6.06
+2012,Kia,Kia Rio,2389,Korean,Sedan,0,1400,107,135,Naturally Aspirated,Petrol,Automatic,4,5,0,13600,6.06
+2012,Kia,Kia Picanto,2306,Korean,Hatchback,0,1200,87,120,Naturally Aspirated,Petrol,Automatic,5,5,0,11200,6.06
+2012,Speranza Motors,Speranza Motors A113,1906,Chinese,Hatchback,0,1300,83,114,Naturally Aspirated,Petrol,Manual,5,5,1,8000,6.06
+2012,Hyundai,Hyundai i10,1785,Korean,Hatchback,0,1100,69,99,Naturally Aspirated,Petrol,Automatic,5,5,0,10600,6.06
+2012,Daihatsu,Daihatsu Terios,1670,Japanese,SUV/Crossover,0,1500,105,140,Naturally Aspirated,Petrol,Automatic,5,5,0,17000,6.06
+2012,Volkswagen,Volkswagen Passat,1472,European,Sedan,0,1400,122,210,Turbo,Petrol,Automatic,4,5,0,19995,6.06
+2012,Renault,Renault Fluence,1370,European,Sedan,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,4,5,0,17600,6.06
+2012,Toyota,Toyota Fortuner,1187,Japanese,SUV/Crossover,0,2700,163,245,Naturally Aspirated,Petrol,Automatic,5,7,1,28500,6.06
+2012,Jeep,Jeep Cherokee,1083,American,SUV/Crossover,0,3700,210,319,Naturally Aspirated,Petrol,Automatic,5,5,1,23395,6.06
+2012,Chevrolet,Chevrolet Cruze,889,American,Sedan,0,1600,116,155,Naturally Aspirated,Petrol,Automatic,4,5,0,16800,6.06
+2012,Chevrolet,Chevrolet Spark,841,American,Hatchback,0,1000,68,93,Naturally Aspirated,Petrol,Manual,5,5,0,12245,6.06
+2012,Peugeot,Peugeot 508,776,European,Sedan,0,1600,165,240,Turbo,Petrol,Automatic,4,5,0,26500,6.06
+2012,Proton,Proton Saga,717,Malaysian,Sedan,0,1300,94,120,Naturally Aspirated,Petrol,Automatic,4,5,0,11000,6.06
+2012,Fiat,Fiat Punto,689,European,Hatchback,0,1400,77,115,Naturally Aspirated,Petrol,Manual,5,5,0,13900,6.06
+2012,BMW,BMW 5-Series,629,European,Sedan,0,2000,184,270,Turbo,Petrol,Automatic,4,5,1,46900,6.06
+2012,Brilliance,Brilliance M2 (BS4),609,Chinese,Sedan,0,1600,100,138,Naturally Aspirated,Petrol,Automatic,4,5,1,13200,6.06
+2012,Volkswagen,Volkswagen Golf,605,European,Hatchback,0,1400,140,250,Turbo,Petrol,Automatic,5,5,0,17995,6.06
+2012,Honda,Honda Civic,589,Japanese,Sedan,0,1600,123,151,Naturally Aspirated,Petrol,Automatic,4,5,0,15805,6.06
+2012,Speranza Motors,Speranza Motors A516,583,Chinese,Sedan,0,1600,119,147,Naturally Aspirated,Petrol,Manual,4,5,1,10800,6.06
+2012,BMW,BMW 3-Series,582,European,Sedan,0,1600,136,220,Turbo,Petrol,Automatic,4,5,1,34900,6.06
+2012,Volkswagen,Volkswagen Jetta,580,European,Sedan,0,1600,105,148,Naturally Aspirated,Petrol,Automatic,4,5,0,16495,6.06
+2012,Ford,Ford Focus,551,American,Sedan,0,1600,125,159,Naturally Aspirated,Petrol,Automatic,4,5,0,16500,6.06
+2012,Nissan,Nissan Caravan,543,Japanese,Van/Microbus,1,2500,129,356,Turbo,Diesel,Manual,4,14,0,24500,6.06
+2012,Kia,Kia Soul,542,Korean,SUV/Crossover,0,1600,124,156,Naturally Aspirated,Petrol,Automatic,5,5,0,13900,6.06
+2012,Daihatsu,Daihatsu MAX,541,Japanese,Pickup,1,1500,97,134,Naturally Aspirated,Petrol,Manual,2,2,0,12500,6.06
+2012,BMW,BMW X3,536,European,SUV/Crossover,0,2000,184,270,Turbo,Petrol,Automatic,5,5,1,37100,6.06
+2012,Renault,Renault Duster,514,European,SUV/Crossover,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,5,5,0,14500,6.06
+2012,Jeep,Jeep Wrangler,510,American,SUV/Crossover,0,3600,285,353,Naturally Aspirated,Petrol,Automatic,5,5,1,22045,6.06
+2012,Proton,Proton Gen-2,496,Malaysian,Hatchback,0,1600,110,148,Naturally Aspirated,Petrol,Automatic,5,5,0,13200,6.06
+2012,Toyota,Toyota Land Cruiser,494,Japanese,SUV/Crossover,0,4600,304,439,Naturally Aspirated,Petrol,Automatic,5,7,0,77700,6.06
+2012,Brilliance,Brilliance V5,470,Chinese,SUV/Crossover,0,1600,118,151,Naturally Aspirated,Petrol,Automatic,5,5,1,15500,6.06
+2012,Chevrolet,Chevrolet Sonic,442,American,Sedan,0,1600,115,155,Naturally Aspirated,Petrol,Automatic,4,5,0,13865,6.06
+2013,Hyundai,Hyundai Accent,21431,Korean,Sedan,0,1600,125,156,Naturally Aspirated,Petrol,Automatic,4,5,1,14545,6.87
+2013,Chevrolet,Chevrolet T-Series,18182,American,Pickup,1,2500,79,176,Naturally Aspirated,Diesel,Manual,2,2,1,16800,6.87
+2013,Geely,Geely Emgrand EC7,9375,Chinese,Sedan,0,1500,107,140,Naturally Aspirated,Petrol,Manual,4,5,1,11500,6.87
+2013,Chevrolet,Chevrolet Lanos,9134,American,Sedan,0,1500,86,133,Naturally Aspirated,Petrol,Manual,4,5,1,9950,6.87
+2013,Chevrolet,Chevrolet Aveo,7981,American,Sedan,0,1500,86,132,Naturally Aspirated,Petrol,Automatic,4,5,1,12500,6.87
+2013,Mitsubishi,Mitsubishi Lancer,6633,Japanese,Sedan,0,1600,117,154,Naturally Aspirated,Petrol,Automatic,4,5,0,15995,6.87
+2013,Toyota,Toyota Hilux,6359,Japanese,Pickup,1,2500,102,260,Turbo,Diesel,Manual,2,2,0,20600,6.87
+2013,Toyota,Toyota Corolla,5590,Japanese,Sedan,0,1600,121,154,Naturally Aspirated,Petrol,Automatic,4,5,0,16230,6.87
+2013,Hyundai,Hyundai Avante,4879,Korean,Sedan,0,1600,121,156,Naturally Aspirated,Petrol,Automatic,4,5,1,16815,6.87
+2013,Renault,Renault Logan,4062,European,Sedan,0,1600,90,128,Naturally Aspirated,Petrol,Manual,4,5,0,11200,6.87
+2013,Renault,Renault Sandero,3513,European,Hatchback,0,1600,110,148,Naturally Aspirated,Petrol,Automatic,5,5,0,11500,6.87
+2013,Chevrolet,Chevrolet Optra,3481,American,Sedan,0,1500,110,146,Naturally Aspirated,Petrol,Automatic,4,5,1,14100,6.87
+2013,Golden Dragon,Golden Dragon MPV,3290,Chinese,Van/Microbus,1,2200,102,193,Naturally Aspirated,Petrol,Manual,4,14,1,14500,6.87
+2013,Opel,Opel Astra,3201,European,Sedan,0,1600,115,155,Naturally Aspirated,Petrol,Automatic,4,5,0,19500,6.87
+2013,Kia,Kia Sportage,3125,Korean,SUV/Crossover,0,1600,140,168,Naturally Aspirated,Petrol,Automatic,5,5,0,19000,6.87
+2013,Toyota,Toyota HiAce,3019,Japanese,Van/Microbus,1,2500,102,260,Turbo,Diesel,Manual,4,14,0,25500,6.87
+2013,Suzuki,Suzuki Alto,2723,Japanese,Hatchback,0,800,47,68,Naturally Aspirated,Petrol,Manual,5,4,0,7950,6.87
+2013,Kia,Kia Carens,2680,Korean,MPV,0,1600,135,165,Naturally Aspirated,Petrol,Automatic,5,7,0,19200,6.87
+2013,Speranza Motors,Speranza Motors Tiggo,2648,Chinese,SUV/Crossover,0,1600,118,147,Naturally Aspirated,Petrol,Manual,5,5,1,12400,6.87
+2013,Hyundai,Hyundai Tucson,2533,Korean,SUV/Crossover,0,1600,130,161,Naturally Aspirated,Petrol,Automatic,5,5,0,19395,6.87
+2013,Kia,Kia Cerato,2418,Korean,Sedan,0,1600,130,157,Naturally Aspirated,Petrol,Automatic,4,5,0,15600,6.87
+2013,Kia,Kia Picanto,2184,Korean,Hatchback,0,1200,87,120,Naturally Aspirated,Petrol,Automatic,5,5,0,11500,6.87
+2013,Peugeot,Peugeot 301,2147,European,Sedan,0,1600,115,150,Naturally Aspirated,Petrol,Automatic,4,5,0,13800,6.87
+2013,Skoda,Skoda Octavia,2015,European,Sedan,0,1400,150,250,Turbo,Petrol,Automatic,5,5,0,21000,6.87
+2013,Kia,Kia Rio,1955,Korean,Sedan,0,1400,107,135,Naturally Aspirated,Petrol,Automatic,4,5,0,13600,6.87
+2013,BMW,BMW 3-Series,1697,European,Sedan,0,1600,136,220,Turbo,Petrol,Automatic,4,5,1,32550,6.87
+2013,Speranza Motors,Speranza Motors Envy,1645,Chinese,Sedan,0,1500,109,140,Naturally Aspirated,Petrol,Manual,4,5,1,10800,6.87
+2013,Brilliance,Brilliance V5,1562,Chinese,SUV/Crossover,0,1600,118,151,Naturally Aspirated,Petrol,Automatic,5,5,1,15800,6.87
+2013,Speranza Motors,Speranza Motors A113,1526,Chinese,Hatchback,0,1300,83,114,Naturally Aspirated,Petrol,Manual,5,5,1,8200,6.87
+2013,Brilliance,Brilliance M2 (BS4),1325,Chinese,Sedan,0,1600,100,138,Naturally Aspirated,Petrol,Automatic,4,5,1,13400,6.87
+2013,Daihatsu,Daihatsu Terios,1096,Japanese,SUV/Crossover,0,1500,105,140,Naturally Aspirated,Petrol,Automatic,5,5,0,17300,6.87
+2013,Renault,Renault Fluence,1089,European,Sedan,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,4,5,0,17900,6.87
+2013,Toyota,Toyota Fortuner,985,Japanese,SUV/Crossover,0,2700,163,245,Naturally Aspirated,Petrol,Automatic,5,7,1,29000,6.87
+2013,Jinbei,Jinbei Haise,946,Chinese,Van/Microbus,1,2200,102,193,Naturally Aspirated,Petrol,Manual,4,14,1,14200,6.87
+2013,Toyota,Toyota Land Cruiser,878,Japanese,SUV/Crossover,0,4600,304,439,Naturally Aspirated,Petrol,Automatic,5,7,0,78555,6.87
+2013,Toyota,Toyota Yaris,861,Japanese,Hatchback,0,1300,84,121,Naturally Aspirated,Petrol,Automatic,5,5,0,14370,6.87
+2013,Peugeot,Peugeot 508,837,European,Sedan,0,1600,165,240,Turbo,Petrol,Automatic,4,5,0,27000,6.87
+2013,BMW,BMW X3,741,European,SUV/Crossover,0,2000,184,270,Turbo,Petrol,Automatic,5,5,1,38500,6.87
+2013,Jeep,Jeep Cherokee,730,American,SUV/Crossover,0,3700,210,319,Naturally Aspirated,Petrol,Automatic,5,5,1,23995,6.87
+2013,Chevrolet,Chevrolet Cruze,670,American,Sedan,0,1600,116,155,Naturally Aspirated,Petrol,Automatic,4,5,0,17130,6.87
+2013,Great Wall,Great Wall Wingle,606,Chinese,Pickup,1,2200,105,190,Naturally Aspirated,Petrol,Manual,4,5,1,13800,6.87
+2013,Volkswagen,Volkswagen Passat,596,European,Sedan,0,1400,122,210,Turbo,Petrol,Automatic,4,5,0,20845,6.87
+2013,Proton,Proton Gen-2,593,Malaysian,Hatchback,0,1600,110,148,Naturally Aspirated,Petrol,Automatic,5,5,0,13500,6.87
+2013,Toyota,Toyota Coaster,579,Japanese,Truck/Bus,1,4200,130,284,Naturally Aspirated,Diesel,Manual,2,29,0,52000,6.87
+2013,Hyundai,Hyundai i10,574,Korean,Hatchback,0,1100,69,99,Naturally Aspirated,Petrol,Automatic,5,5,0,10800,6.87
+2013,Jeep,Jeep Wrangler,542,American,SUV/Crossover,0,3600,285,353,Naturally Aspirated,Petrol,Automatic,5,5,1,22295,6.87
+2013,Mitsubishi,Mitsubishi Triton,541,Japanese,Pickup,1,2500,136,314,Turbo,Diesel,Manual,4,5,0,21500,6.87
+2013,Volkswagen,Volkswagen Jetta,531,European,Sedan,0,1600,105,148,Naturally Aspirated,Petrol,Automatic,4,5,0,16720,6.87
+2013,Daihatsu,Daihatsu MAX,500,Japanese,Pickup,1,1500,97,134,Naturally Aspirated,Petrol,Manual,2,2,0,12800,6.87
+2013,Citroen,Citroen C-Elysee,489,European,Sedan,0,1600,115,150,Naturally Aspirated,Petrol,Automatic,4,5,0,13800,6.87
+2014,Hyundai,Hyundai Accent,29314,Korean,Sedan,0,1600,125,156,Naturally Aspirated,Petrol,Automatic,4,5,1,14645,7.08
+2014,Chevrolet,Chevrolet T-Series,24892,American,Pickup,1,2500,79,176,Naturally Aspirated,Diesel,Manual,2,2,1,17100,7.08
+2014,Nissan,Nissan Sunny,20433,Japanese,Sedan,0,1500,108,134,Naturally Aspirated,Petrol,Automatic,4,5,1,11990,7.08
+2014,Geely,Geely Emgrand EC7,14994,Chinese,Sedan,0,1500,107,140,Naturally Aspirated,Petrol,Manual,4,5,1,11700,7.08
+2014,Chevrolet,Chevrolet Lanos,10339,American,Sedan,0,1500,86,133,Naturally Aspirated,Petrol,Manual,4,5,1,10100,7.08
+2014,Chevrolet,Chevrolet Aveo,9783,American,Sedan,0,1500,86,132,Naturally Aspirated,Petrol,Automatic,4,5,1,12700,7.08
+2014,Toyota,Toyota Corolla,7550,Japanese,Sedan,0,1600,121,154,Naturally Aspirated,Petrol,Automatic,4,5,0,16800,7.08
+2014,Hyundai,Hyundai Tucson,7075,Korean,SUV/Crossover,0,1600,130,161,Naturally Aspirated,Petrol,Automatic,5,5,0,21450,7.08
+2014,Toyota,Toyota Hilux,6264,Japanese,Pickup,1,2500,102,260,Turbo,Diesel,Manual,2,2,0,21000,7.08
+2014,Hyundai,Hyundai Avante,5963,Korean,Sedan,0,1600,121,156,Naturally Aspirated,Petrol,Automatic,4,5,1,17200,7.08
+2014,Renault,Renault Logan,5641,European,Sedan,0,1600,90,128,Naturally Aspirated,Petrol,Manual,4,5,0,11400,7.08
+2014,Mitsubishi,Mitsubishi Lancer,5411,Japanese,Sedan,0,1600,117,154,Naturally Aspirated,Petrol,Automatic,4,5,0,17195,7.08
+2014,Skoda,Skoda Octavia,4883,European,Sedan,0,1400,150,250,Turbo,Petrol,Automatic,5,5,0,21400,7.08
+2014,Toyota,Toyota HiAce,4738,Japanese,Van/Microbus,1,2500,102,260,Turbo,Diesel,Manual,4,14,0,26000,7.08
+2014,Kia,Kia Sportage,4456,Korean,SUV/Crossover,0,1600,140,168,Naturally Aspirated,Petrol,Automatic,5,5,0,21600,7.08
+2014,Peugeot,Peugeot 301,4367,European,Sedan,0,1600,115,150,Naturally Aspirated,Petrol,Automatic,4,5,0,14000,7.08
+2014,Golden Dragon,Golden Dragon MPV,4352,Chinese,Van/Microbus,1,2200,102,193,Naturally Aspirated,Petrol,Manual,4,14,1,14800,7.08
+2014,Kia,Kia Rio,3640,Korean,Sedan,0,1400,107,135,Naturally Aspirated,Petrol,Automatic,4,5,0,13900,7.08
+2014,Kia,Kia Cerato,3578,Korean,Sedan,0,1600,130,157,Naturally Aspirated,Petrol,Automatic,4,5,0,15900,7.08
+2014,Suzuki,Suzuki Alto,3357,Japanese,Hatchback,0,800,47,68,Naturally Aspirated,Petrol,Manual,5,4,0,8100,7.08
+2014,Toyota,Toyota Yaris,3340,Japanese,Hatchback,0,1300,84,121,Naturally Aspirated,Petrol,Automatic,5,5,0,14430,7.08
+2014,Chevrolet,Chevrolet Optra,2988,American,Sedan,0,1500,110,146,Naturally Aspirated,Petrol,Automatic,4,5,1,12800,7.08
+2014,Renault,Renault Fluence,2791,European,Sedan,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,4,5,0,18200,7.08
+2014,Opel,Opel Astra,2666,European,Sedan,0,1600,115,155,Naturally Aspirated,Petrol,Automatic,4,5,0,19800,7.08
+2014,Kia,Kia Carens,2521,Korean,MPV,0,1600,135,165,Naturally Aspirated,Petrol,Automatic,5,7,0,19500,7.08
+2014,Speranza Motors,Speranza Motors Tiggo,2457,Chinese,SUV/Crossover,0,1600,118,147,Naturally Aspirated,Petrol,Manual,5,5,1,12600,7.08
+2014,Speranza Motors,Speranza Motors Envy,2362,Chinese,Sedan,0,1500,109,140,Naturally Aspirated,Petrol,Manual,4,5,1,11000,7.08
+2014,Hyundai,Hyundai i10,2239,Korean,Hatchback,0,1250,87,120,Naturally Aspirated,Petrol,Automatic,5,5,0,11500,7.08
+2014,Renault,Renault Sandero,2204,European,Hatchback,0,1600,110,148,Naturally Aspirated,Petrol,Automatic,5,5,0,11700,7.08
+2014,Toyota,Toyota Land Cruiser,2045,Japanese,SUV/Crossover,0,4600,304,439,Naturally Aspirated,Petrol,Automatic,5,7,0,79605,7.08
+2014,Nissan,Nissan Dualis,1970,Japanese,SUV/Crossover,0,1200,117,190,Turbo,Petrol,Automatic,5,5,0,21500,7.08
+2014,BMW,BMW 3-Series,1946,European,Sedan,0,1600,136,220,Turbo,Petrol,Automatic,4,5,1,32750,7.08
+2014,Mercedes-Benz,Mercedes-Benz C-Class,1741,European,Sedan,0,1600,156,250,Turbo,Petrol,Automatic,4,5,1,38400,7.08
+2014,Skoda,Skoda Rapid,1687,European,Sedan,0,1600,105,153,Naturally Aspirated,Petrol,Automatic,4,5,0,16800,7.08
+2014,Kia,Kia Picanto,1685,Korean,Hatchback,0,1200,87,120,Naturally Aspirated,Petrol,Automatic,5,5,0,11800,7.08
+2014,Brilliance,Brilliance V5,1550,Chinese,SUV/Crossover,0,1600,118,151,Naturally Aspirated,Petrol,Automatic,5,5,1,16000,7.08
+2014,Jinbei,Jinbei Haise,1469,Chinese,Van/Microbus,1,2200,102,193,Naturally Aspirated,Petrol,Manual,4,14,1,14500,7.08
+2014,Chevrolet,Chevrolet Cruze,1422,American,Sedan,0,1600,116,155,Naturally Aspirated,Petrol,Automatic,4,5,0,17170,7.08
+2014,Daihatsu,Daihatsu Terios,1385,Japanese,SUV/Crossover,0,1500,105,140,Naturally Aspirated,Petrol,Automatic,5,5,0,17600,7.08
+2014,Opel,Opel Insignia,1324,European,Sedan,0,1600,170,260,Turbo,Petrol,Automatic,4,5,0,27500,7.08
+2014,Geely,Geely LC (Panda),1261,Chinese,Hatchback,0,1300,85,110,Naturally Aspirated,Petrol,Manual,5,5,0,7500,7.08
+2014,Jeep,Jeep Cherokee,1249,American,SUV/Crossover,0,3700,210,319,Naturally Aspirated,Petrol,Automatic,5,5,1,22995,7.08
+2014,Toyota,Toyota Fortuner,1084,Japanese,SUV/Crossover,0,2700,163,245,Naturally Aspirated,Petrol,Automatic,5,7,1,29500,7.08
+2014,Nissan,Nissan Juke,1066,Japanese,SUV/Crossover,0,1600,117,158,Naturally Aspirated,Petrol,Automatic,5,5,0,19170,7.08
+2014,Mitsubishi,Mitsubishi Attrage,997,Japanese,Sedan,0,1200,78,100,Naturally Aspirated,Petrol,Automatic,4,5,0,13200,7.08
+2014,Renault,Renault Duster,920,European,SUV/Crossover,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,5,5,0,15000,7.08
+2014,Mazda,Mazda 3,902,Japanese,Sedan,0,1600,105,145,Naturally Aspirated,Petrol,Automatic,4,5,0,16945,7.08
+2014,Citroen,Citroen C-Elysee,873,European,Sedan,0,1600,115,150,Naturally Aspirated,Petrol,Automatic,4,5,0,14000,7.08
+2014,Volkswagen,Volkswagen Passat,853,European,Sedan,0,1400,122,210,Turbo,Petrol,Automatic,4,5,0,20995,7.08
+2014,Peugeot,Peugeot 508,787,European,Sedan,0,1600,165,240,Turbo,Petrol,Automatic,4,5,0,27500,7.08
+2015,Hyundai,Hyundai Accent,25449,Korean,Sedan,0,1600,125,156,Naturally Aspirated,Petrol,Automatic,4,5,1,14745,7.69
+2015,Chevrolet,Chevrolet T-Series,25191,American,Pickup,1,2500,79,176,Naturally Aspirated,Diesel,Manual,2,2,1,17400,7.69
+2015,Nissan,Nissan Sunny,17575,Japanese,Sedan,0,1500,108,134,Naturally Aspirated,Petrol,Automatic,4,5,1,11990,7.69
+2015,Renault,Renault Logan,10746,European,Sedan,0,1600,90,128,Naturally Aspirated,Petrol,Manual,4,5,0,11600,7.69
+2015,Chevrolet,Chevrolet Lanos,8359,American,Sedan,0,1500,86,133,Naturally Aspirated,Petrol,Manual,4,5,1,10200,7.69
+2015,Chevrolet,Chevrolet Aveo,8260,American,Sedan,0,1500,86,132,Naturally Aspirated,Petrol,Automatic,4,5,1,12900,7.69
+2015,Mitsubishi,Mitsubishi Lancer,7806,Japanese,Sedan,0,1600,117,154,Naturally Aspirated,Petrol,Automatic,4,5,0,17395,7.69
+2015,Hyundai,Hyundai Tucson,7075,Korean,SUV/Crossover,0,1600,130,161,Naturally Aspirated,Petrol,Automatic,5,5,0,21650,7.69
+2015,Hyundai,Hyundai Avante,6801,Korean,Sedan,0,1600,121,156,Naturally Aspirated,Petrol,Automatic,4,5,1,17250,7.69
+2015,Toyota,Toyota Corolla,6365,Japanese,Sedan,0,1600,121,154,Naturally Aspirated,Petrol,Automatic,4,5,0,16950,7.69
+2015,Geely,Geely Emgrand EC7,5700,Chinese,Sedan,0,1500,107,140,Naturally Aspirated,Petrol,Manual,4,5,1,11900,7.69
+2015,Skoda,Skoda Octavia,5206,European,Sedan,0,1400,150,250,Turbo,Petrol,Automatic,5,5,0,21800,7.69
+2015,Renault,Renault Sandero,4975,European,Hatchback,0,1600,110,148,Naturally Aspirated,Petrol,Automatic,5,5,0,11900,7.69
+2015,Golden Dragon,Golden Dragon MPV,4691,Chinese,Van/Microbus,1,2200,102,193,Naturally Aspirated,Petrol,Manual,4,14,1,15000,7.69
+2015,Kia,Kia Sportage,4525,Korean,SUV/Crossover,0,1600,140,168,Naturally Aspirated,Petrol,Automatic,5,5,0,21900,7.69
+2015,Toyota,Toyota Hilux,4507,Japanese,Pickup,1,2500,102,260,Turbo,Diesel,Manual,2,2,0,21400,7.69
+2015,Toyota,Toyota HiAce,4181,Japanese,Van/Microbus,1,2500,102,260,Turbo,Diesel,Manual,4,14,0,26500,7.69
+2015,Kia,Kia Cerato,3858,Korean,Sedan,0,1600,130,157,Naturally Aspirated,Petrol,Automatic,4,5,0,15890,7.69
+2015,Chevrolet,Chevrolet Optra,3506,American,Sedan,0,1500,110,146,Naturally Aspirated,Petrol,Automatic,4,5,1,13000,7.69
+2015,Hyundai,Hyundai i10,3089,Korean,Hatchback,0,1250,87,120,Naturally Aspirated,Petrol,Automatic,5,5,0,11800,7.69
+2015,Toyota,Toyota Yaris,2866,Japanese,Hatchback,0,1300,84,121,Naturally Aspirated,Petrol,Automatic,5,5,0,14845,7.69
+2015,Suzuki,Suzuki Ciaz,2655,Japanese,Sedan,0,1500,104,138,Naturally Aspirated,Petrol,Automatic,4,5,0,13800,7.69
+2015,Opel,Opel Astra,2647,European,Sedan,0,1600,115,155,Naturally Aspirated,Petrol,Automatic,4,5,0,20100,7.69
+2015,Chevrolet,Chevrolet Cruze,2524,American,Sedan,0,1600,116,155,Naturally Aspirated,Petrol,Automatic,4,5,0,16170,7.69
+2015,Kia,Kia Rio,2419,Korean,Sedan,0,1400,107,135,Naturally Aspirated,Petrol,Automatic,4,5,0,13990,7.69
+2015,Nissan,Nissan Sentra,2344,Japanese,Sedan,0,1600,113,154,Naturally Aspirated,Petrol,Automatic,4,5,1,16480,7.69
+2015,Peugeot,Peugeot 301,2175,European,Sedan,0,1600,115,150,Naturally Aspirated,Petrol,Automatic,4,5,0,14200,7.69
+2015,Renault,Renault Fluence,2139,European,Sedan,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,4,5,0,18500,7.69
+2015,Speranza Motors,Speranza Motors Envy,2134,Chinese,Sedan,0,1500,109,140,Naturally Aspirated,Petrol,Manual,4,5,1,11200,7.69
+2015,Speranza Motors,Speranza Motors Tiggo,2110,Chinese,SUV/Crossover,0,1600,118,147,Naturally Aspirated,Petrol,Manual,5,5,1,12800,7.69
+2015,Mazda,Mazda 3,1911,Japanese,Sedan,0,1600,105,145,Naturally Aspirated,Petrol,Automatic,4,5,0,16945,7.69
+2015,Renault,Renault Duster,1894,European,SUV/Crossover,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,5,5,0,15200,7.69
+2015,Opel,Opel Insignia,1855,European,Sedan,0,1600,170,260,Turbo,Petrol,Automatic,4,5,0,27900,7.69
+2015,Toyota,Toyota Fortuner,1779,Japanese,SUV/Crossover,0,2700,163,245,Naturally Aspirated,Petrol,Automatic,5,7,1,30000,7.69
+2015,Kia,Kia Carens,1730,Korean,MPV,0,1600,135,165,Naturally Aspirated,Petrol,Automatic,5,7,0,19800,7.69
+2015,BMW,BMW 3-Series,1721,European,Sedan,0,1600,136,220,Turbo,Petrol,Automatic,4,5,1,32950,7.69
+2015,Jeep,Jeep Cherokee,1490,American,SUV/Crossover,0,3700,210,319,Naturally Aspirated,Petrol,Automatic,5,5,1,22995,7.69
+2015,Mercedes-Benz,Mercedes-Benz C-Class,1490,European,Sedan,0,1600,156,250,Turbo,Petrol,Automatic,4,5,1,38400,7.69
+2015,Suzuki,Suzuki Alto,1434,Japanese,Hatchback,0,800,47,68,Naturally Aspirated,Petrol,Manual,5,4,0,8250,7.69
+2015,Geely,Geely LC (Panda),1416,Chinese,Hatchback,0,1300,85,110,Naturally Aspirated,Petrol,Manual,5,5,0,7700,7.69
+2015,Suzuki,Suzuki Swift,1232,Japanese,Hatchback,0,1200,84,113,Naturally Aspirated,Petrol,Automatic,5,5,0,13200,7.69
+2015,Kia,Kia Picanto,1101,Korean,Hatchback,0,1200,87,120,Naturally Aspirated,Petrol,Automatic,5,5,0,12000,7.69
+2015,Mitsubishi,Mitsubishi Attrage,1100,Japanese,Sedan,0,1200,78,100,Naturally Aspirated,Petrol,Automatic,4,5,0,13500,7.69
+2015,Subaru,Subaru XV,1094,Japanese,SUV/Crossover,0,1600,114,150,Naturally Aspirated,Petrol,Automatic,5,5,0,21595,7.69
+2015,Nissan,Nissan Juke,1086,Japanese,SUV/Crossover,0,1600,117,158,Naturally Aspirated,Petrol,Automatic,5,5,0,20250,7.69
+2015,Toyota,Toyota Land Cruiser,1071,Japanese,SUV/Crossover,0,4600,304,439,Naturally Aspirated,Petrol,Automatic,5,7,0,80155,7.69
+2015,Jinbei,Jinbei Haise,1038,Chinese,Van/Microbus,1,2200,102,193,Naturally Aspirated,Petrol,Manual,4,14,1,14800,7.69
+2015,Toyota,Toyota Land Cruiser Prado,989,Japanese,SUV/Crossover,0,4000,271,381,Naturally Aspirated,Petrol,Automatic,5,7,0,44000,7.69
+2015,Nissan,Nissan Dualis,987,Japanese,SUV/Crossover,0,1200,117,190,Turbo,Petrol,Automatic,5,5,0,21800,7.69
+2015,Jeep,Jeep Wrangler,986,American,SUV/Crossover,0,3600,285,353,Naturally Aspirated,Petrol,Automatic,5,5,1,22795,7.69
+2016,Chevrolet,Chevrolet T-Series,17463,American,Pickup,1,2500,79,176,Naturally Aspirated,Diesel,Manual,2,2,1,17800,10.03
+2016,Hyundai,Hyundai Accent,14216,Korean,Sedan,0,1600,125,156,Naturally Aspirated,Petrol,Automatic,4,5,1,14745,10.03
+2016,Nissan,Nissan Sunny,12208,Japanese,Sedan,0,1500,108,134,Naturally Aspirated,Petrol,Automatic,4,5,1,11990,10.03
+2016,Hyundai,Hyundai Avante,9757,Korean,Sedan,0,1600,121,156,Naturally Aspirated,Petrol,Automatic,4,5,1,17250,10.03
+2016,Chevrolet,Chevrolet N-Series,7971,American,Truck/Bus,1,4300,115,285,Naturally Aspirated,Diesel,Manual,2,3,1,26500,10.03
+2016,Hyundai,Hyundai Tucson,7735,Korean,SUV/Crossover,0,1600,130,161,Naturally Aspirated,Petrol,Automatic,5,5,0,22700,10.03
+2016,Mitsubishi,Mitsubishi Lancer,7189,Japanese,Sedan,0,1600,117,154,Naturally Aspirated,Petrol,Automatic,4,5,0,17595,10.03
+2016,Nissan,Nissan Sentra,4822,Japanese,Sedan,0,1600,113,154,Naturally Aspirated,Petrol,Automatic,4,5,1,16780,10.03
+2016,Chery,Chery Tiggo (T11),4529,Chinese,SUV/Crossover,0,1600,126,160,Naturally Aspirated,Petrol,Automatic,5,5,1,12800,10.03
+2016,Toyota,Toyota Corolla,4203,Japanese,Sedan,0,1600,121,154,Naturally Aspirated,Petrol,Automatic,4,5,0,17300,10.03
+2016,Geely,Geely Emgrand EC7,4052,Chinese,Sedan,0,1500,107,140,Naturally Aspirated,Petrol,Manual,4,5,1,12100,10.03
+2016,Kia,Kia Sportage,4043,Korean,SUV/Crossover,0,1600,132,161,Naturally Aspirated,Petrol,Automatic,5,5,0,22150,10.03
+2016,Opel,Opel Astra,3882,European,Sedan,0,1600,115,155,Naturally Aspirated,Petrol,Automatic,4,5,0,20800,10.03
+2016,Chevrolet,Chevrolet Aveo,3698,American,Sedan,0,1500,86,132,Naturally Aspirated,Petrol,Automatic,4,5,1,13100,10.03
+2016,Kia,Kia Cerato,3665,Korean,Sedan,0,1600,130,157,Naturally Aspirated,Petrol,Automatic,4,5,0,15990,10.03
+2016,Chery,Chery Envy,3644,Chinese,Sedan,0,1500,109,140,Naturally Aspirated,Petrol,Manual,4,5,1,11400,10.03
+2016,Chevrolet,Chevrolet Lanos,3449,American,Sedan,0,1500,86,133,Naturally Aspirated,Petrol,Manual,4,5,1,10300,10.03
+2016,Nissan,Nissan Pickup,3006,Japanese,Pickup,1,2500,133,304,Turbo,Diesel,Manual,2,2,1,18500,10.03
+2016,Nissan,Nissan Dualis,2761,Japanese,SUV/Crossover,0,1200,117,190,Turbo,Petrol,Automatic,5,5,0,22100,10.03
+2016,Chevrolet,Chevrolet N300,2722,American,Van/Microbus,1,1200,85,108,Naturally Aspirated,Petrol,Manual,5,8,1,8500,10.03
+2016,Opel,Opel Insignia,2706,European,Sedan,0,1600,170,260,Turbo,Petrol,Automatic,4,5,0,28300,10.03
+2016,Hyundai,Hyundai Creta,2382,Korean,SUV/Crossover,0,1600,123,151,Naturally Aspirated,Petrol,Automatic,5,5,0,17500,10.03
+2016,Toyota,Toyota Hilux,2374,Japanese,Pickup,1,2500,102,260,Turbo,Diesel,Manual,2,2,0,22500,10.03
+2016,Hyundai,Hyundai i10,2357,Korean,Hatchback,0,1250,87,120,Naturally Aspirated,Petrol,Automatic,5,5,0,12000,10.03
+2016,Subaru,Subaru XV,2258,Japanese,SUV/Crossover,0,1600,114,150,Naturally Aspirated,Petrol,Automatic,5,5,0,21595,10.03
+2016,Toyota,Toyota HiAce,2135,Japanese,Van/Microbus,1,2500,102,260,Turbo,Diesel,Manual,4,14,0,27000,10.03
+2016,Jeep,Jeep Renegade,2008,American,SUV/Crossover,0,1400,140,230,Turbo,Petrol,Automatic,5,5,0,17995,10.03
+2016,Chevrolet,Chevrolet Cruze,2006,American,Sedan,0,1600,116,155,Naturally Aspirated,Petrol,Automatic,4,5,0,16620,10.03
+2016,Hyundai,Hyundai Solaris,1871,Korean,Sedan,0,1600,123,151,Naturally Aspirated,Petrol,Automatic,4,5,0,14745,10.03
+2016,Mitsubishi,Mitsubishi Fuso,1727,Japanese,Truck/Bus,1,3900,136,370,Turbo,Diesel,Manual,2,3,0,29500,10.03
+2016,Peugeot,Peugeot 301,1549,European,Sedan,0,1600,115,150,Naturally Aspirated,Petrol,Automatic,4,5,0,14400,10.03
+2016,Renault,Renault Duster,1474,European,SUV/Crossover,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,5,5,0,15500,10.03
+2016,Mazda,Mazda 3,1412,Japanese,Sedan,0,1600,105,145,Naturally Aspirated,Petrol,Automatic,4,5,0,17845,10.03
+2016,Toyota,Toyota Fortuner,1384,Japanese,SUV/Crossover,0,2700,163,245,Naturally Aspirated,Petrol,Automatic,5,7,1,31500,10.03
+2016,Chevrolet,Chevrolet Optra,1365,American,Sedan,0,1500,110,146,Naturally Aspirated,Petrol,Automatic,4,5,1,13200,10.03
+2016,Mercedes-Benz,Mercedes-Benz Actros,1341,European,Truck/Bus,1,12000,408,2000,Turbo,Diesel,Automatic,2,2,1,95000,10.03
+2016,Skoda,Skoda Octavia,1114,European,Sedan,0,1400,150,250,Turbo,Petrol,Automatic,5,5,0,22200,10.03
+2016,Jeep,Jeep Cherokee,1103,American,SUV/Crossover,0,3700,210,319,Naturally Aspirated,Petrol,Automatic,5,5,1,23495,10.03
+2016,Toyota,Toyota Land Cruiser Prado,1093,Japanese,SUV/Crossover,0,4000,271,381,Naturally Aspirated,Petrol,Automatic,5,7,0,44800,10.03
+2016,Toyota,Toyota Land Cruiser,992,Japanese,SUV/Crossover,0,4600,304,439,Naturally Aspirated,Petrol,Automatic,5,7,0,83825,10.03
+2016,Renault,Renault Logan,953,European,Sedan,0,1600,90,128,Naturally Aspirated,Petrol,Manual,4,5,0,11800,10.03
+2016,Kia,Kia Rio,935,Korean,Sedan,0,1400,107,135,Naturally Aspirated,Petrol,Automatic,4,5,0,14165,10.03
+2016,Golden Dragon,Golden Dragon MPV,912,Chinese,Van/Microbus,1,2200,102,193,Naturally Aspirated,Petrol,Manual,4,14,1,15200,10.03
+2016,Kia,Kia Carens,900,Korean,MPV,0,1600,135,165,Naturally Aspirated,Petrol,Automatic,5,7,0,20100,10.03
+2016,Kia,Kia Soul,815,Korean,SUV/Crossover,0,1600,124,156,Naturally Aspirated,Petrol,Automatic,5,5,0,15800,10.03
+2016,Opel,Opel Mokka,791,European,SUV/Crossover,0,1400,140,200,Turbo,Petrol,Automatic,5,5,0,21500,10.03
+2016,Kia,Kia Picanto,765,Korean,Hatchback,0,1200,87,120,Naturally Aspirated,Petrol,Automatic,5,5,0,12200,10.03
+2016,Peugeot,Peugeot 508,705,European,Sedan,0,1600,165,240,Turbo,Petrol,Automatic,4,5,0,28200,10.03
+2016,Kia,Kia Ceed,681,Korean,Hatchback,0,1600,130,157,Naturally Aspirated,Petrol,Automatic,5,5,0,18500,10.03
+2016,Fiat,Fiat Punto,655,European,Hatchback,0,1400,77,115,Naturally Aspirated,Petrol,Manual,5,5,0,14500,10.03
+2017,Chevrolet,Chevrolet T-Series,14770,American,Pickup,1,2500,79,176,Naturally Aspirated,Diesel,Manual,2,2,1,18200,17.78
+2017,Nissan,Nissan Sunny,10738,Japanese,Sedan,0,1500,108,134,Naturally Aspirated,Petrol,Automatic,4,5,1,11990,17.78
+2017,Hyundai,Hyundai Accent,8438,Korean,Sedan,0,1600,125,156,Naturally Aspirated,Petrol,Automatic,4,5,1,14745,17.78
+2017,Hyundai,Hyundai Avante,8228,Korean,Sedan,0,1600,121,156,Naturally Aspirated,Petrol,Automatic,4,5,1,17150,17.78
+2017,Mitsubishi,Mitsubishi Lancer,5365,Japanese,Sedan,0,1600,117,154,Naturally Aspirated,Petrol,Automatic,4,5,0,17795,17.78
+2017,Nissan,Nissan Sentra,5297,Japanese,Sedan,0,1600,113,154,Naturally Aspirated,Petrol,Automatic,4,5,1,16990,17.78
+2017,Chevrolet,Chevrolet Optra,4770,American,Sedan,0,1500,110,146,Naturally Aspirated,Petrol,Automatic,4,5,1,13400,17.78
+2017,Chevrolet,Chevrolet N-Series,4579,American,Truck/Bus,1,4300,115,285,Naturally Aspirated,Diesel,Manual,2,3,1,27000,17.78
+2017,Hyundai,Hyundai Tucson,4081,Korean,SUV/Crossover,0,1600,130,161,Naturally Aspirated,Petrol,Automatic,5,5,0,22700,17.78
+2017,Nissan,Nissan Dualis,3946,Japanese,SUV/Crossover,0,1200,117,190,Turbo,Petrol,Automatic,5,5,0,22500,17.78
+2017,Toyota,Toyota Corolla,3462,Japanese,Sedan,0,1600,121,154,Naturally Aspirated,Petrol,Automatic,4,5,0,18500,17.78
+2017,Renault,Renault Duster,3417,European,SUV/Crossover,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,5,5,0,15800,17.78
+2017,Chery,Chery Tiggo (T11),3191,Chinese,SUV/Crossover,0,1600,126,160,Naturally Aspirated,Petrol,Automatic,5,5,1,13000,17.78
+2017,Kia,Kia Cerato,3085,Korean,Sedan,0,1600,130,157,Naturally Aspirated,Petrol,Automatic,4,5,0,16490,17.78
+2017,Geely,Geely Emgrand EC7,2700,Chinese,Sedan,0,1500,107,140,Naturally Aspirated,Petrol,Manual,4,5,1,12300,17.78
+2017,Opel,Opel Astra,2364,European,Sedan,0,1600,115,155,Naturally Aspirated,Petrol,Automatic,4,5,0,21200,17.78
+2017,Chery,Chery Envy,2286,Chinese,Sedan,0,1500,109,140,Naturally Aspirated,Petrol,Manual,4,5,1,11600,17.78
+2017,Renault,Renault Logan,2281,European,Sedan,0,1600,90,128,Naturally Aspirated,Petrol,Manual,4,5,0,12000,17.78
+2017,Toyota,Toyota HiAce,2211,Japanese,Van/Microbus,1,2500,102,260,Turbo,Diesel,Manual,4,14,0,27500,17.78
+2017,Renault,Renault Kadjar,2077,European,SUV/Crossover,0,1200,130,205,Turbo,Petrol,Automatic,5,5,0,22500,17.78
+2017,Chevrolet,Chevrolet Aveo,1849,American,Sedan,0,1500,86,132,Naturally Aspirated,Petrol,Automatic,4,5,1,13300,17.78
+2017,Opel,Opel Insignia,1727,European,Sedan,0,1600,170,260,Turbo,Petrol,Automatic,4,5,0,28700,17.78
+2017,Kia,Kia Sportage,1557,Korean,SUV/Crossover,0,1600,132,161,Naturally Aspirated,Petrol,Automatic,5,5,0,22990,17.78
+2017,Toyota,Toyota Land Cruiser,1486,Japanese,SUV/Crossover,0,4600,304,439,Naturally Aspirated,Petrol,Automatic,5,7,0,84775,17.78
+2017,Toyota,Toyota Land Cruiser Prado,1326,Japanese,SUV/Crossover,0,4000,271,381,Naturally Aspirated,Petrol,Automatic,5,7,0,45500,17.78
+2017,Ford,Ford Focus,1230,American,Sedan,0,1600,125,159,Naturally Aspirated,Petrol,Automatic,4,5,0,16775,17.78
+2017,Chevrolet,Chevrolet Lanos,1188,American,Sedan,0,1500,86,133,Naturally Aspirated,Petrol,Manual,4,5,1,10400,17.78
+2017,Chevrolet,Chevrolet N300,1136,American,Van/Microbus,1,1200,85,108,Naturally Aspirated,Petrol,Manual,5,8,1,8700,17.78
+2017,Mitsubishi,Mitsubishi Fuso,1048,Japanese,Truck/Bus,1,3900,136,370,Turbo,Diesel,Manual,2,3,0,30200,17.78
+2017,Fiat,Fiat Tipo,1038,European,Sedan,0,1600,110,152,Naturally Aspirated,Petrol,Automatic,4,5,0,15200,17.78
+2017,Jeep,Jeep Renegade,1032,American,SUV/Crossover,0,1400,140,230,Turbo,Petrol,Automatic,5,5,0,17995,17.78
+2017,Nissan,Nissan Pickup,973,Japanese,Pickup,1,2500,133,304,Turbo,Diesel,Manual,2,2,1,18900,17.78
+2017,Mercedes-Benz,Mercedes-Benz Sprinter,797,European,Van/Microbus,1,2143,163,360,Turbo,Diesel,Manual,4,15,0,32495,17.78
+2017,Mazda,Mazda 3,783,Japanese,Sedan,0,1600,105,145,Naturally Aspirated,Petrol,Automatic,4,5,0,17845,17.78
+2017,Mercedes-Benz,Mercedes-Benz Actros,754,European,Truck/Bus,1,12000,408,2000,Turbo,Diesel,Automatic,2,2,1,97000,17.78
+2017,Renault,Renault Megane,745,European,Sedan,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,4,5,0,19800,17.78
+2017,Jeep,Jeep Cherokee,728,American,SUV/Crossover,0,3700,210,319,Naturally Aspirated,Petrol,Automatic,5,5,1,23595,17.78
+2017,Subaru,Subaru XV,713,Japanese,SUV/Crossover,0,1600,114,150,Naturally Aspirated,Petrol,Automatic,5,5,0,21695,17.78
+2017,Toyota,Toyota Fortuner,635,Japanese,SUV/Crossover,0,2700,163,245,Naturally Aspirated,Petrol,Automatic,5,7,1,32000,17.78
+2017,Jinbei,Jinbei Haise,605,Chinese,Van/Microbus,1,2200,102,193,Naturally Aspirated,Petrol,Manual,4,14,1,15200,17.78
+2017,Chevrolet,Chevrolet Cruze,585,American,Sedan,0,1600,116,155,Naturally Aspirated,Petrol,Automatic,4,5,0,16975,17.78
+2017,Toyota,Toyota Hilux,548,Japanese,Pickup,1,2500,102,260,Turbo,Diesel,Manual,2,2,0,23000,17.78
+2017,Ford,Ford Kuga,543,American,SUV/Crossover,0,1500,180,240,Turbo,Petrol,Automatic,5,5,0,23750,17.78
+2017,Renault,Renault Sandero,499,European,Hatchback,0,1600,110,148,Naturally Aspirated,Petrol,Automatic,5,5,0,12300,17.78
+2017,Toyota,Toyota C-HR,471,Japanese,SUV/Crossover,0,1200,114,185,Turbo,Petrol,Automatic,5,5,0,22500,17.78
+2017,Kia,Kia Picanto,435,Korean,Hatchback,0,1200,87,120,Naturally Aspirated,Petrol,Automatic,5,5,0,12800,17.78
+2017,Hyundai,Hyundai Creta,369,Korean,SUV/Crossover,0,1600,123,151,Naturally Aspirated,Petrol,Automatic,5,5,0,17900,17.78
+2017,Peugeot,Peugeot 301,355,European,Sedan,0,1600,115,150,Naturally Aspirated,Petrol,Automatic,4,5,0,14800,17.78
+2017,Renault,Renault Captur,347,European,SUV/Crossover,0,1200,120,190,Turbo,Petrol,Automatic,5,5,0,17800,17.78
+2017,Karry,Karry Yoyo,319,Chinese,Van/Microbus,1,1100,68,92,Naturally Aspirated,Petrol,Manual,5,7,1,7800,17.78
+2018,Chevrolet,Chevrolet T-Series,19415,American,Pickup,1,2500,79,176,Naturally Aspirated,Diesel,Manual,2,2,1,18600,17.77
+2018,Nissan,Nissan Sunny,13545,Japanese,Sedan,0,1500,108,134,Naturally Aspirated,Petrol,Automatic,4,5,1,12110,17.77
+2018,Hyundai,Hyundai Avante,12276,Korean,Sedan,0,1600,121,156,Naturally Aspirated,Petrol,Automatic,4,5,1,16950,17.77
+2018,Hyundai,Hyundai Accent,9763,Korean,Sedan,0,1600,125,156,Naturally Aspirated,Petrol,Automatic,4,5,1,14995,17.77
+2018,Hyundai,Hyundai Tucson,8048,Korean,SUV/Crossover,0,1600,130,161,Naturally Aspirated,Petrol,Automatic,5,5,0,22550,17.77
+2018,Renault,Renault Duster,7143,European,SUV/Crossover,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,5,5,0,16500,17.77
+2018,BYD,BYD F3,6893,Chinese,Sedan,0,1500,108,145,Naturally Aspirated,Petrol,Manual,4,5,1,10200,17.77
+2018,Toyota,Toyota Corolla,6837,Japanese,Sedan,0,1600,121,154,Naturally Aspirated,Petrol,Automatic,4,5,0,18600,17.77
+2018,Chevrolet,Chevrolet N-Series,6689,American,Truck/Bus,1,4300,115,285,Naturally Aspirated,Diesel,Manual,2,3,1,27500,17.77
+2018,Chevrolet,Chevrolet Optra,6162,American,Sedan,0,1500,110,146,Naturally Aspirated,Petrol,Automatic,4,5,1,13600,17.77
+2018,Nissan,Nissan Sentra,5883,Japanese,Sedan,0,1600,113,154,Naturally Aspirated,Petrol,Automatic,4,5,1,16990,17.77
+2018,Renault,Renault Kadjar,4838,European,SUV/Crossover,0,1200,130,205,Turbo,Petrol,Automatic,5,5,0,22900,17.77
+2018,Kia,Kia Sportage,4678,Korean,SUV/Crossover,0,1600,132,161,Naturally Aspirated,Petrol,Automatic,5,5,0,23600,17.77
+2018,Nissan,Nissan Dualis,4500,Japanese,SUV/Crossover,0,1200,117,190,Turbo,Petrol,Automatic,5,5,0,22900,17.77
+2018,Renault,Renault Logan,4093,European,Sedan,0,1600,90,128,Naturally Aspirated,Petrol,Manual,4,5,0,12200,17.77
+2018,Chery,Chery Tiggo (T11),3894,Chinese,SUV/Crossover,0,1600,126,160,Naturally Aspirated,Petrol,Automatic,5,5,1,13200,17.77
+2018,Kia,Kia Cerato,3716,Korean,Sedan,0,1600,130,157,Naturally Aspirated,Petrol,Automatic,4,5,0,16800,17.77
+2018,Fiat,Fiat Tipo,3046,European,Sedan,0,1600,110,152,Naturally Aspirated,Petrol,Automatic,4,5,0,15500,17.77
+2018,Opel,Opel Astra,2781,European,Sedan,0,1600,115,155,Naturally Aspirated,Petrol,Automatic,4,5,0,21600,17.77
+2018,Chevrolet,Chevrolet Lanos,2537,American,Sedan,0,1500,86,133,Naturally Aspirated,Petrol,Manual,4,5,1,10500,17.77
+2018,Toyota,Toyota HiAce,2456,Japanese,Van/Microbus,1,2500,102,260,Turbo,Diesel,Manual,4,14,0,28000,17.77
+2018,Mitsubishi,Mitsubishi Lancer,2451,Japanese,Sedan,0,1600,117,154,Naturally Aspirated,Petrol,Automatic,4,5,0,17995,17.77
+2018,Chevrolet,Chevrolet Aveo,2175,American,Sedan,0,1500,86,132,Naturally Aspirated,Petrol,Automatic,4,5,1,13500,17.77
+2018,Nissan,Nissan Pickup,2171,Japanese,Pickup,1,2500,133,304,Turbo,Diesel,Manual,2,2,1,19300,17.77
+2018,Mitsubishi,Mitsubishi Eclipse Cross,2042,Japanese,SUV/Crossover,0,1500,150,250,Turbo,Petrol,Automatic,5,5,0,23295,17.77
+2018,Lada,Lada Granta,2014,Russian,Sedan,0,1600,98,145,Naturally Aspirated,Petrol,Manual,4,5,1,8800,17.77
+2018,Zotye,Zotye T600,1728,Chinese,SUV/Crossover,0,1500,156,215,Turbo,Petrol,Automatic,5,5,0,14500,17.77
+2018,Ford,Ford Focus,1661,American,Sedan,0,1600,125,159,Naturally Aspirated,Petrol,Automatic,4,5,0,17950,17.77
+2018,Opel,Opel Insignia,1624,European,Sedan,0,1600,170,260,Turbo,Petrol,Automatic,4,5,0,30200,17.77
+2018,Subaru,Subaru XV,1594,Japanese,SUV/Crossover,0,1600,114,150,Naturally Aspirated,Petrol,Automatic,5,5,0,21795,17.77
+2018,Chevrolet,Chevrolet N300,1444,American,Van/Microbus,1,1200,85,108,Naturally Aspirated,Petrol,Manual,5,8,1,8900,17.77
+2018,Mitsubishi,Mitsubishi Fuso,1278,Japanese,Truck/Bus,1,3900,136,370,Turbo,Diesel,Manual,2,3,0,31000,17.77
+2018,Toyota,Toyota Hilux,1251,Japanese,Pickup,1,2500,102,260,Turbo,Diesel,Manual,2,2,0,23500,17.77
+2018,Renault,Renault Megane,994,European,Sedan,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,4,5,0,20200,17.77
+2018,Peugeot,Peugeot 3008,933,European,SUV/Crossover,0,1600,165,240,Turbo,Petrol,Automatic,5,5,0,27500,17.77
+2018,Jeep,Jeep Cherokee,869,American,SUV/Crossover,0,3700,210,319,Naturally Aspirated,Petrol,Automatic,5,5,1,24395,17.77
+2018,Peugeot,Peugeot 301,848,European,Sedan,0,1600,115,150,Naturally Aspirated,Petrol,Automatic,4,5,0,15000,17.77
+2018,Renault,Renault Captur,843,European,SUV/Crossover,0,1200,120,190,Turbo,Petrol,Automatic,5,5,0,18200,17.77
+2018,Toyota,Toyota Fortuner,839,Japanese,SUV/Crossover,0,2700,163,245,Naturally Aspirated,Petrol,Automatic,5,7,1,32500,17.77
+2018,Mercedes-Benz,Mercedes-Benz Actros,832,European,Truck/Bus,1,12000,408,2000,Turbo,Diesel,Automatic,2,2,1,99500,17.77
+2018,Mazda,Mazda 3,800,Japanese,Sedan,0,1600,105,145,Naturally Aspirated,Petrol,Automatic,4,5,0,18095,17.77
+2018,Jeep,Jeep Renegade,747,American,SUV/Crossover,0,1400,140,230,Turbo,Petrol,Automatic,5,5,0,18445,17.77
+2018,Ford,Ford Kuga,718,American,SUV/Crossover,0,1500,180,240,Turbo,Petrol,Automatic,5,5,0,23940,17.77
+2018,Geely,Geely Emgrand X7,662,Chinese,SUV/Crossover,0,1300,131,185,Turbo,Petrol,Automatic,5,5,0,15800,17.77
+2018,Opel,Opel Grandland X,642,European,SUV/Crossover,0,1600,163,240,Turbo,Petrol,Automatic,5,5,0,26500,17.77
+2018,Toyota,Toyota Land Cruiser,613,Japanese,SUV/Crossover,0,4600,304,439,Naturally Aspirated,Petrol,Automatic,5,7,0,84315,17.77
+2018,Peugeot,Peugeot 508,581,European,Sedan,0,1600,165,240,Turbo,Petrol,Automatic,4,5,0,29000,17.77
+2018,Suzuki,Suzuki Alto,503,Japanese,Hatchback,0,800,47,68,Naturally Aspirated,Petrol,Manual,5,4,0,8600,17.77
+2018,Chevrolet,Chevrolet Equinox,495,American,SUV/Crossover,0,1500,170,275,Turbo,Petrol,Automatic,5,5,0,23580,17.77
+2018,Renault,Renault Sandero,486,European,Hatchback,0,1600,110,148,Naturally Aspirated,Petrol,Automatic,5,5,0,12500,17.77
+2019,Chevrolet,Chevrolet T-Series,19661,American,Pickup,1,2500,79,176,Naturally Aspirated,Diesel,Manual,2,2,1,19000,16.77
+2019,Nissan,Nissan Sunny,13028,Japanese,Sedan,0,1500,108,134,Naturally Aspirated,Petrol,Automatic,4,5,1,12460,16.77
+2019,Toyota,Toyota Corolla,10752,Japanese,Sedan,0,1600,121,154,Naturally Aspirated,Petrol,Automatic,4,5,0,18700,16.77
+2019,Chevrolet,Chevrolet N-Series,9319,American,Truck/Bus,1,4300,115,285,Naturally Aspirated,Diesel,Manual,2,3,1,28000,16.77
+2019,Hyundai,Hyundai Avante,9023,Korean,Sedan,0,1600,121,156,Naturally Aspirated,Petrol,Automatic,4,5,1,17200,16.77
+2019,Hyundai,Hyundai Tucson,6867,Korean,SUV/Crossover,0,1600,130,161,Naturally Aspirated,Petrol,Automatic,5,5,0,23200,16.77
+2019,Kia,Kia Sportage,6099,Korean,SUV/Crossover,0,1600,132,161,Naturally Aspirated,Petrol,Automatic,5,5,0,23750,16.77
+2019,Renault,Renault Duster,5997,European,SUV/Crossover,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,5,5,0,16800,16.77
+2019,BYD,BYD F3,5976,Chinese,Sedan,0,1500,108,145,Naturally Aspirated,Petrol,Manual,4,5,1,10400,16.77
+2019,Chevrolet,Chevrolet Optra,5115,American,Sedan,0,1500,110,146,Naturally Aspirated,Petrol,Automatic,4,5,1,13800,16.77
+2019,Fiat,Fiat Tipo,4385,European,Sedan,0,1600,110,152,Naturally Aspirated,Petrol,Automatic,4,5,0,15800,16.77
+2019,Chevrolet,Chevrolet Aveo,4234,American,Sedan,0,1500,86,132,Naturally Aspirated,Petrol,Automatic,4,5,1,13700,16.77
+2019,Renault,Renault Logan,3656,European,Sedan,0,1600,90,128,Naturally Aspirated,Petrol,Manual,4,5,0,12400,16.77
+2019,Golden Dragon,Golden Dragon MPV,3474,Chinese,Van/Microbus,1,2200,102,193,Naturally Aspirated,Petrol,Manual,4,14,1,16000,16.77
+2019,Chery,Chery Tiggo (T11),3061,Chinese,SUV/Crossover,0,1600,126,160,Naturally Aspirated,Petrol,Automatic,5,5,1,13400,16.77
+2019,Peugeot,Peugeot 301,2828,European,Sedan,0,1600,115,150,Naturally Aspirated,Petrol,Automatic,4,5,0,15200,16.77
+2019,Renault,Renault Megane,2800,European,Sedan,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,4,5,0,20600,16.77
+2019,Toyota,Toyota HiAce,2780,Japanese,Van/Microbus,1,2500,102,260,Turbo,Diesel,Manual,4,14,0,31500,16.77
+2019,Nissan,Nissan Sentra,2775,Japanese,Sedan,0,1600,113,154,Naturally Aspirated,Petrol,Automatic,4,5,1,17790,16.77
+2019,Nissan,Nissan Pickup,2726,Japanese,Pickup,1,2500,133,304,Turbo,Diesel,Manual,2,2,1,19700,16.77
+2019,Nissan,Nissan Dualis,2611,Japanese,SUV/Crossover,0,1200,117,190,Turbo,Petrol,Automatic,5,5,0,23300,16.77
+2019,Lada,Lada Granta,2595,Russian,Sedan,0,1600,98,145,Naturally Aspirated,Petrol,Manual,4,5,1,9000,16.77
+2019,Chery,Chery Arrizo 7,2275,Chinese,Sedan,0,1600,126,160,Naturally Aspirated,Petrol,Automatic,4,5,0,13200,16.77
+2019,Peugeot,Peugeot 3008,2115,European,SUV/Crossover,0,1600,165,240,Turbo,Petrol,Automatic,5,5,0,28000,16.77
+2019,Chevrolet,Chevrolet N300,2031,American,Van/Microbus,1,1200,85,108,Naturally Aspirated,Petrol,Manual,5,8,1,9100,16.77
+2019,Renault,Renault Kadjar,1983,European,SUV/Crossover,0,1200,130,205,Turbo,Petrol,Automatic,5,5,0,23300,16.77
+2019,Hyundai,Hyundai Accent,1800,Korean,Sedan,0,1600,125,156,Naturally Aspirated,Petrol,Automatic,4,5,1,14995,16.77
+2019,Mitsubishi,Mitsubishi Eclipse Cross,1758,Japanese,SUV/Crossover,0,1500,150,250,Turbo,Petrol,Automatic,5,5,0,23595,16.77
+2019,Geely,Geely Emgrand X7,1588,Chinese,SUV/Crossover,0,1300,131,185,Turbo,Petrol,Automatic,5,5,0,16100,16.77
+2019,Toyota,Toyota Hilux,1467,Japanese,Pickup,1,2500,102,260,Turbo,Diesel,Manual,2,2,0,24000,16.77
+2019,Mitsubishi,Mitsubishi Fuso,1307,Japanese,Truck/Bus,1,3900,136,370,Turbo,Diesel,Manual,2,3,0,31800,16.77
+2019,Peugeot,Peugeot 5008,1239,European,SUV/Crossover,0,1600,165,240,Turbo,Petrol,Automatic,5,7,0,30500,16.77
+2019,Kia,Kia Cerato,1230,Korean,Sedan,0,1600,130,157,Naturally Aspirated,Petrol,Automatic,4,5,0,17790,16.77
+2019,Peugeot,Peugeot 508,1171,European,Sedan,0,1600,165,240,Turbo,Petrol,Automatic,4,5,0,32500,16.77
+2019,Subaru,Subaru XV,1131,Japanese,SUV/Crossover,0,1600,114,150,Naturally Aspirated,Petrol,Automatic,5,5,0,21895,16.77
+2019,Chevrolet,Chevrolet Lanos,1096,American,Sedan,0,1500,86,133,Naturally Aspirated,Petrol,Manual,4,5,1,10600,16.77
+2019,Mercedes-Benz,Mercedes-Benz Actros,1068,European,Truck/Bus,1,12000,408,2000,Turbo,Diesel,Automatic,2,2,1,102000,16.77
+2019,Citroen,Citroen C-Elysee,926,European,Sedan,0,1600,115,150,Naturally Aspirated,Petrol,Automatic,4,5,0,15200,16.77
+2019,Kia,Kia Pegas,895,Korean,Sedan,0,1400,95,132,Naturally Aspirated,Petrol,Automatic,4,5,0,11800,16.77
+2019,Toyota,Toyota Fortuner,859,Japanese,SUV/Crossover,0,2700,163,245,Naturally Aspirated,Petrol,Automatic,5,7,1,33000,16.77
+2019,Citroen,Citroen C5 Aircross,756,European,SUV/Crossover,0,1600,165,240,Turbo,Petrol,Automatic,5,5,0,27200,16.77
+2019,Peugeot,Peugeot 2008,744,European,SUV/Crossover,0,1600,120,160,Naturally Aspirated,Petrol,Automatic,5,5,0,20500,16.77
+2019,Toyota,Toyota Rush,669,Japanese,SUV/Crossover,0,1500,103,136,Naturally Aspirated,Petrol,Automatic,5,7,0,18500,16.77
+2019,Mazda,Mazda 3,640,Japanese,Sedan,0,1600,105,145,Naturally Aspirated,Petrol,Automatic,4,5,0,21000,16.77
+2019,Ford,Ford Kuga,635,American,SUV/Crossover,0,1500,180,240,Turbo,Petrol,Automatic,5,5,0,24105,16.77
+2019,Jeep,Jeep Cherokee,595,American,SUV/Crossover,0,3700,210,319,Naturally Aspirated,Petrol,Automatic,5,5,1,25240,16.77
+2019,Jeep,Jeep Renegade,581,American,SUV/Crossover,0,1400,140,230,Turbo,Petrol,Automatic,5,5,0,22025,16.77
+2019,Mitsubishi,Mitsubishi Xpander,563,Japanese,MPV,0,1500,104,141,Naturally Aspirated,Petrol,Automatic,5,7,0,17500,16.77
+2019,Renault,Renault Sandero,557,European,Hatchback,0,1600,110,148,Naturally Aspirated,Petrol,Automatic,5,5,0,12700,16.77
+2019,Opel,Opel Astra,522,European,Sedan,0,1600,115,155,Naturally Aspirated,Petrol,Automatic,4,5,0,22000,16.77
+2020,Chevrolet,Chevrolet T-Series,20713,American,Pickup,1,2500,79,176,Naturally Aspirated,Diesel,Manual,2,2,1,19400,15.76
+2020,Toyota,Toyota Corolla,13946,Japanese,Sedan,0,1600,121,154,Naturally Aspirated,Petrol,Automatic,4,5,0,19600,15.76
+2020,Nissan,Nissan Sunny,12693,Japanese,Sedan,0,1500,108,134,Naturally Aspirated,Petrol,Automatic,4,5,1,14730,15.76
+2020,Fiat,Fiat Tipo,12528,European,Sedan,0,1600,110,152,Naturally Aspirated,Petrol,Automatic,4,5,0,16200,15.76
+2020,Chevrolet,Chevrolet N-Series,9622,American,Truck/Bus,1,4300,115,285,Naturally Aspirated,Diesel,Manual,2,3,1,28500,15.76
+2020,Hyundai,Hyundai Avante,9621,Korean,Sedan,0,1600,121,156,Naturally Aspirated,Petrol,Automatic,4,5,1,19150,15.76
+2020,Kia,Kia Sportage,7799,Korean,SUV/Crossover,0,1600,132,161,Naturally Aspirated,Petrol,Automatic,5,5,0,23990,15.76
+2020,Renault,Renault Logan,6930,European,Sedan,0,1600,90,128,Naturally Aspirated,Petrol,Manual,4,5,0,12600,15.76
+2020,Hyundai,Hyundai Tucson,6778,Korean,SUV/Crossover,0,1600,130,161,Naturally Aspirated,Petrol,Automatic,5,5,0,23550,15.76
+2020,MG,MG 5,5792,Chinese,Sedan,0,1500,112,150,Naturally Aspirated,Petrol,Automatic,4,5,0,12500,15.76
+2020,Chevrolet,Chevrolet Optra,5513,American,Sedan,0,1500,110,146,Naturally Aspirated,Petrol,Automatic,4,5,1,14000,15.76
+2020,Renault,Renault Duster,4733,European,SUV/Crossover,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,5,5,0,17100,15.76
+2020,MG,MG ZS,4711,Chinese,SUV/Crossover,0,1500,112,150,Naturally Aspirated,Petrol,Automatic,5,5,0,14800,15.76
+2020,Toyota,Toyota HiAce,4644,Japanese,Van/Microbus,1,2500,102,260,Turbo,Diesel,Manual,4,14,0,32000,15.76
+2020,Chery,Chery Arrizo 5,4568,Chinese,Sedan,0,1500,114,141,Naturally Aspirated,Petrol,Automatic,4,5,1,11200,15.76
+2020,Chevrolet,Chevrolet N300,4343,American,Van/Microbus,1,1200,85,108,Naturally Aspirated,Petrol,Manual,5,8,1,9300,15.76
+2020,BYD,BYD F3,4090,Chinese,Sedan,0,1500,108,145,Naturally Aspirated,Petrol,Manual,4,5,1,10600,15.76
+2020,Golden Dragon,Golden Dragon MPV,3774,Chinese,Van/Microbus,1,2200,102,193,Naturally Aspirated,Petrol,Manual,4,14,1,16200,15.76
+2020,Renault,Renault Megane,3637,European,Sedan,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,4,5,0,21000,15.76
+2020,Nissan,Nissan Pickup,3399,Japanese,Pickup,1,2500,133,304,Turbo,Diesel,Manual,2,2,1,20100,15.76
+2020,Chery,Chery Tiggo (T11),3056,Chinese,SUV/Crossover,0,1600,126,160,Naturally Aspirated,Petrol,Automatic,5,5,1,13600,15.76
+2020,Chevrolet,Chevrolet Captiva,3042,American,SUV/Crossover,0,1500,148,255,Turbo,Petrol,Automatic,5,7,0,17800,15.76
+2020,Hyundai,Hyundai Accent,2899,Korean,Sedan,0,1600,125,156,Naturally Aspirated,Petrol,Automatic,4,5,1,15295,15.76
+2020,Peugeot,Peugeot 3008,2818,European,SUV/Crossover,0,1600,165,240,Turbo,Petrol,Automatic,5,5,0,28600,15.76
+2020,Citroen,Citroen C5 Aircross,2548,European,SUV/Crossover,0,1600,165,240,Turbo,Petrol,Automatic,5,5,0,27800,15.76
+2020,Peugeot,Peugeot 301,2350,European,Sedan,0,1600,115,150,Naturally Aspirated,Petrol,Automatic,4,5,0,15500,15.76
+2020,Nissan,Nissan Dualis,2306,Japanese,SUV/Crossover,0,1200,117,190,Turbo,Petrol,Automatic,5,5,0,23700,15.76
+2020,Chery,Chery Tiggo 7,2179,Chinese,SUV/Crossover,0,1500,145,210,Turbo,Petrol,Automatic,5,5,1,15500,15.76
+2020,Lada,Lada Granta,2175,Russian,Sedan,0,1600,98,145,Naturally Aspirated,Petrol,Manual,4,5,1,9200,15.76
+2020,Kia,Kia Cerato,2174,Korean,Sedan,0,1600,130,157,Naturally Aspirated,Petrol,Automatic,4,5,0,17890,15.76
+2020,MG,MG RX5,1919,Chinese,SUV/Crossover,0,1500,169,250,Turbo,Petrol,Automatic,5,5,0,18200,15.76
+2020,Nissan,Nissan Sentra,1766,Japanese,Sedan,0,1600,113,154,Naturally Aspirated,Petrol,Automatic,4,5,1,19090,15.76
+2020,Toyota,Toyota Hilux,1562,Japanese,Pickup,1,2500,102,260,Turbo,Diesel,Manual,2,2,0,24500,15.76
+2020,MG,MG 6,1436,Chinese,Sedan,0,1500,169,250,Turbo,Petrol,Automatic,4,5,0,16500,15.76
+2020,MG,MG HS,1337,Chinese,SUV/Crossover,0,1500,169,250,Turbo,Petrol,Automatic,5,5,0,20500,15.76
+2020,Mitsubishi,Mitsubishi Eclipse Cross,1322,Japanese,SUV/Crossover,0,1500,150,250,Turbo,Petrol,Automatic,5,5,0,22995,15.76
+2020,Citroen,Citroen C-Elysee,1275,European,Sedan,0,1600,115,150,Naturally Aspirated,Petrol,Automatic,4,5,0,15500,15.76
+2020,Renault,Renault Kadjar,1098,European,SUV/Crossover,0,1200,130,205,Turbo,Petrol,Automatic,5,5,0,23700,15.76
+2020,Chevrolet,Chevrolet Aveo,1056,American,Sedan,0,1500,86,132,Naturally Aspirated,Petrol,Automatic,4,5,1,13900,15.76
+2020,Peugeot,Peugeot 508,1050,European,Sedan,0,1600,165,240,Turbo,Petrol,Automatic,4,5,0,33200,15.76
+2020,Peugeot,Peugeot 5008,921,European,SUV/Crossover,0,1600,165,240,Turbo,Petrol,Automatic,5,7,0,31200,15.76
+2020,Subaru,Subaru XV,880,Japanese,SUV/Crossover,0,1600,114,150,Naturally Aspirated,Petrol,Automatic,5,5,0,22145,15.76
+2020,Toyota,Toyota Fortuner,837,Japanese,SUV/Crossover,0,2700,163,245,Naturally Aspirated,Petrol,Automatic,5,7,1,33500,15.76
+2020,Citroen,Citroen C3,815,European,Hatchback,0,1200,110,205,Turbo,Petrol,Automatic,5,5,0,16800,15.76
+2020,Toyota,Toyota Rush,787,Japanese,SUV/Crossover,0,1500,103,136,Naturally Aspirated,Petrol,Automatic,5,7,0,18800,15.76
+2020,Citroen,Citroen C4 Picasso,741,European,MPV,0,1600,165,240,Turbo,Petrol,Automatic,5,7,0,27500,15.76
+2020,Suzuki,Suzuki Alto,727,Japanese,Hatchback,0,800,47,68,Naturally Aspirated,Petrol,Manual,5,4,0,8900,15.76
+2020,Mitsubishi,Mitsubishi Fuso,719,Japanese,Truck/Bus,1,3900,136,370,Turbo,Diesel,Manual,2,3,0,32500,15.76
+2020,Suzuki,Suzuki S-Presso,699,Japanese,Hatchback,0,1000,67,90,Naturally Aspirated,Petrol,Manual,5,4,0,7800,15.76
+2020,Renault,Renault Sandero,695,European,Hatchback,0,1600,110,148,Naturally Aspirated,Petrol,Automatic,5,5,0,12900,15.76
+2021,Chevrolet,Chevrolet T-Series,27311,American,Pickup,1,2500,79,176,Naturally Aspirated,Diesel,Manual,2,2,1,19800,15.65
+2021,Nissan,Nissan Sunny,16812,Japanese,Sedan,0,1500,108,134,Naturally Aspirated,Petrol,Automatic,4,5,1,14930,15.65
+2021,Toyota,Toyota Corolla,14923,Japanese,Sedan,0,1600,121,154,Naturally Aspirated,Petrol,Automatic,4,5,0,19825,15.65
+2021,Fiat,Fiat Tipo,12197,European,Sedan,0,1600,110,152,Naturally Aspirated,Petrol,Automatic,4,5,0,16600,15.65
+2021,Kia,Kia Sportage,12089,Korean,SUV/Crossover,0,1600,132,161,Naturally Aspirated,Petrol,Automatic,5,5,0,24090,15.65
+2021,Chevrolet,Chevrolet N-Series,10952,American,Truck/Bus,1,4300,115,285,Naturally Aspirated,Diesel,Manual,2,3,1,29200,15.65
+2021,MG,MG 5,10313,Chinese,Sedan,0,1500,112,150,Naturally Aspirated,Petrol,Automatic,4,5,0,12800,15.65
+2021,Hyundai,Hyundai Tucson,10187,Korean,SUV/Crossover,0,1600,180,265,Turbo,Petrol,Automatic,5,5,0,23700,15.65
+2021,Hyundai,Hyundai Avante,10146,Korean,Sedan,0,1600,121,156,Naturally Aspirated,Petrol,Automatic,4,5,1,19650,15.65
+2021,BYD,BYD F3,6697,Chinese,Sedan,0,1500,108,145,Naturally Aspirated,Petrol,Manual,4,5,1,10800,15.65
+2021,MG,MG ZS,6597,Chinese,SUV/Crossover,0,1500,112,150,Naturally Aspirated,Petrol,Automatic,5,5,0,15100,15.65
+2021,Chery,Chery Tiggo 7,6158,Chinese,SUV/Crossover,0,1500,145,210,Turbo,Petrol,Automatic,5,5,1,15900,15.65
+2021,Chevrolet,Chevrolet Optra,5935,American,Sedan,0,1500,110,146,Naturally Aspirated,Petrol,Automatic,4,5,1,14200,15.65
+2021,Chery,Chery Arrizo 5,5103,Chinese,Sedan,0,1500,114,141,Naturally Aspirated,Petrol,Automatic,4,5,1,11500,15.65
+2021,Toyota,Toyota HiAce,4990,Japanese,Van/Microbus,1,2500,102,260,Turbo,Diesel,Manual,4,14,0,32800,15.65
+2021,Peugeot,Peugeot 3008,4337,European,SUV/Crossover,0,1600,165,240,Turbo,Petrol,Automatic,5,5,0,29200,15.65
+2021,Suzuki,Suzuki DZire,4328,Japanese,Sedan,0,1200,85,113,Naturally Aspirated,Petrol,Automatic,4,5,0,11200,15.65
+2021,Nissan,Nissan Pickup,4277,Japanese,Pickup,1,2500,133,304,Turbo,Diesel,Manual,2,2,1,20500,15.65
+2021,Chevrolet,Chevrolet N300,4140,American,Van/Microbus,1,1200,85,108,Naturally Aspirated,Petrol,Manual,5,8,1,9500,15.65
+2021,Suzuki,Suzuki Swift,4082,Japanese,Hatchback,0,1200,84,113,Naturally Aspirated,Petrol,Automatic,5,5,0,14500,15.65
+2021,Chery,Chery Tiggo (T11),3840,Chinese,SUV/Crossover,0,1600,126,160,Naturally Aspirated,Petrol,Automatic,5,5,1,13800,15.65
+2021,Hyundai,Hyundai Accent,3354,Korean,Sedan,0,1600,125,156,Naturally Aspirated,Petrol,Automatic,4,5,1,15395,15.65
+2021,Peugeot,Peugeot 301,3259,European,Sedan,0,1600,115,150,Naturally Aspirated,Petrol,Automatic,4,5,0,15800,15.65
+2021,MG,MG 6,3153,Chinese,Sedan,0,1500,169,250,Turbo,Petrol,Automatic,4,5,0,16900,15.65
+2021,Lada,Lada Granta,3062,Russian,Sedan,0,1600,98,145,Naturally Aspirated,Petrol,Manual,4,5,1,9400,15.65
+2021,Golden Dragon,Golden Dragon MPV,3060,Chinese,Van/Microbus,1,2200,102,193,Naturally Aspirated,Petrol,Manual,4,14,1,16500,15.65
+2021,Citroen,Citroen C5 Aircross,2979,European,SUV/Crossover,0,1600,165,240,Turbo,Petrol,Automatic,5,5,0,28400,15.65
+2021,Renault,Renault Duster,2889,European,SUV/Crossover,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,5,5,0,17500,15.65
+2021,Kia,Kia Cerato,2758,Korean,Sedan,0,1600,130,157,Naturally Aspirated,Petrol,Automatic,4,5,0,17890,15.65
+2021,Chevrolet,Chevrolet Captiva,2498,American,SUV/Crossover,0,1500,148,255,Turbo,Petrol,Automatic,5,7,0,18200,15.65
+2021,Nissan,Nissan Sentra,2386,Japanese,Sedan,0,1600,113,154,Naturally Aspirated,Petrol,Automatic,4,5,1,19410,15.65
+2021,MG,MG HS,2355,Chinese,SUV/Crossover,0,1500,169,250,Turbo,Petrol,Automatic,5,5,0,21000,15.65
+2021,Toyota,Toyota Hilux,2242,Japanese,Pickup,1,2400,147,400,Turbo,Diesel,Manual,2,2,0,25000,15.65
+2021,Suzuki,Suzuki Ciaz,2227,Japanese,Sedan,0,1500,104,138,Naturally Aspirated,Petrol,Automatic,4,5,0,14800,15.65
+2021,Suzuki,Suzuki S-Presso,2170,Japanese,Hatchback,0,1000,67,90,Naturally Aspirated,Petrol,Manual,5,4,0,8000,15.65
+2021,Nissan,Nissan Dualis,2096,Japanese,SUV/Crossover,0,1200,117,190,Turbo,Petrol,Automatic,5,5,0,24100,15.65
+2021,Opel,Opel Grandland X,2077,European,SUV/Crossover,0,1600,163,240,Turbo,Petrol,Automatic,5,5,0,27800,15.65
+2021,Peugeot,Peugeot 2008,1988,European,SUV/Crossover,0,1200,130,230,Turbo,Petrol,Automatic,5,5,0,23500,15.65
+2021,Renault,Renault Megane,1978,European,Sedan,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,4,5,0,21500,15.65
+2021,Citroen,Citroen C-Elysee,1910,European,Sedan,0,1600,115,150,Naturally Aspirated,Petrol,Automatic,4,5,0,15800,15.65
+2021,Renault,Renault Logan,1891,European,Sedan,0,1600,90,128,Naturally Aspirated,Petrol,Manual,4,5,0,12900,15.65
+2021,Subaru,Subaru XV,1685,Japanese,SUV/Crossover,0,1600,114,150,Naturally Aspirated,Petrol,Automatic,5,5,0,22245,15.65
+2021,Peugeot,Peugeot 508,1625,European,Sedan,0,1600,165,240,Turbo,Petrol,Automatic,4,5,0,34000,15.65
+2021,Mitsubishi,Mitsubishi Xpander,1601,Japanese,MPV,0,1500,104,141,Naturally Aspirated,Petrol,Automatic,5,7,0,18100,15.65
+2021,Peugeot,Peugeot 5008,1546,European,SUV/Crossover,0,1600,165,240,Turbo,Petrol,Automatic,5,7,0,31900,15.65
+2021,Opel,Opel Crossland X,1544,European,SUV/Crossover,0,1200,110,205,Turbo,Petrol,Automatic,5,5,0,21200,15.65
+2021,Mitsubishi,Mitsubishi Eclipse Cross,1466,Japanese,SUV/Crossover,0,1500,150,250,Turbo,Petrol,Automatic,5,5,0,23395,15.65
+2021,Haval,Haval Jolion,1229,Chinese,SUV/Crossover,0,1500,147,220,Turbo,Petrol,Automatic,5,5,0,17500,15.65
+2021,Renault,Renault Kadjar,1225,European,SUV/Crossover,0,1200,130,205,Turbo,Petrol,Automatic,5,5,0,24100,15.65
+2021,Chery,Chery Tiggo 8,1194,Chinese,SUV/Crossover,0,1500,145,210,Turbo,Petrol,Automatic,5,7,1,18800,15.65
+2022,Chevrolet,Chevrolet T-Series,18343,American,Pickup,1,2500,79,176,Naturally Aspirated,Diesel,Manual,2,2,1,20200,19.16
+2022,Nissan,Nissan Sunny,16842,Japanese,Sedan,0,1500,108,134,Naturally Aspirated,Petrol,Automatic,4,5,1,15180,19.16
+2022,Chevrolet,Chevrolet N-Series,7515,American,Truck/Bus,1,4300,115,285,Naturally Aspirated,Diesel,Manual,2,3,1,30000,19.16
+2022,Chery,Chery Arrizo 5,6720,Chinese,Sedan,0,1500,114,141,Naturally Aspirated,Petrol,Automatic,4,5,1,11800,19.16
+2022,Chery,Chery Tiggo 7,5843,Chinese,SUV/Crossover,0,1500,145,210,Turbo,Petrol,Automatic,5,5,1,16300,19.16
+2022,Chery,Chery Tiggo (T11),5750,Chinese,SUV/Crossover,0,1600,126,160,Naturally Aspirated,Petrol,Automatic,5,5,1,14000,19.16
+2022,Fiat,Fiat Tipo,5508,European,Sedan,0,1600,110,152,Naturally Aspirated,Petrol,Automatic,4,5,0,17000,19.16
+2022,BYD,BYD F3,5349,Chinese,Sedan,0,1500,108,145,Naturally Aspirated,Petrol,Manual,4,5,1,11000,19.16
+2022,Suzuki,Suzuki DZire,5193,Japanese,Sedan,0,1200,85,113,Naturally Aspirated,Petrol,Automatic,4,5,0,11500,19.16
+2022,Toyota,Toyota Corolla,4877,Japanese,Sedan,0,1600,121,154,Naturally Aspirated,Petrol,Automatic,4,5,0,20425,19.16
+2022,MG,MG 5,4800,Chinese,Sedan,0,1500,112,150,Naturally Aspirated,Petrol,Automatic,4,5,0,13100,19.16
+2022,Kia,Kia Sportage,3864,Korean,SUV/Crossover,0,1600,132,161,Naturally Aspirated,Petrol,Automatic,5,5,0,24090,19.16
+2022,Hyundai,Hyundai Avante,3723,Korean,Sedan,0,1600,121,156,Naturally Aspirated,Petrol,Automatic,4,5,1,19950,19.16
+2022,Suzuki,Suzuki Swift,3444,Japanese,Hatchback,0,1200,84,113,Naturally Aspirated,Petrol,Automatic,5,5,0,14800,19.16
+2022,Chevrolet,Chevrolet N300,3214,American,Van/Microbus,1,1200,85,108,Naturally Aspirated,Petrol,Manual,5,8,1,9700,19.16
+2022,Chevrolet,Chevrolet Optra,3003,American,Sedan,0,1500,110,146,Naturally Aspirated,Petrol,Automatic,4,5,1,14500,19.16
+2022,Toyota,Toyota HiAce,2729,Japanese,Van/Microbus,1,2500,102,260,Turbo,Diesel,Manual,4,14,0,33500,19.16
+2022,MG,MG ZS,2706,Chinese,SUV/Crossover,0,1500,112,150,Naturally Aspirated,Petrol,Automatic,5,5,0,15500,19.16
+2022,Renault,Renault Megane,2697,European,Sedan,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,4,5,0,22000,19.16
+2022,Suzuki,Suzuki Ciaz,2588,Japanese,Sedan,0,1500,104,138,Naturally Aspirated,Petrol,Automatic,4,5,0,15100,19.16
+2022,Lada,Lada Granta,2424,Russian,Sedan,0,1600,98,145,Naturally Aspirated,Petrol,Manual,4,5,1,9600,19.16
+2022,Nissan,Nissan Pickup,2371,Japanese,Pickup,1,2500,133,304,Turbo,Diesel,Manual,2,2,1,21000,19.16
+2022,Nissan,Nissan Sentra,2341,Japanese,Sedan,0,1600,113,154,Naturally Aspirated,Petrol,Automatic,4,5,1,19510,19.16
+2022,Toyota,Toyota Hilux,2317,Japanese,Pickup,1,2400,147,400,Turbo,Diesel,Manual,2,2,0,25800,19.16
+2022,Kia,Kia XCeed,2273,Korean,SUV/Crossover,0,1500,160,253,Turbo,Petrol,Automatic,5,5,0,23800,19.16
+2022,Hyundai,Hyundai Tucson,2064,Korean,SUV/Crossover,0,1600,180,265,Turbo,Petrol,Automatic,5,5,0,24950,19.16
+2022,Toyota,Toyota Belta,2012,Japanese,Sedan,0,1500,104,138,Naturally Aspirated,Petrol,Automatic,4,5,0,15100,19.16
+2022,Kia,Kia Cerato,1862,Korean,Sedan,0,1600,130,157,Naturally Aspirated,Petrol,Automatic,4,5,0,19090,19.16
+2022,MG,MG HS,1717,Chinese,SUV/Crossover,0,1500,169,250,Turbo,Petrol,Automatic,5,5,0,21500,19.16
+2022,MG,MG 6,1642,Chinese,Sedan,0,1500,169,250,Turbo,Petrol,Automatic,4,5,0,17300,19.16
+2022,Nissan,Nissan Dualis,1512,Japanese,SUV/Crossover,0,1300,148,250,Turbo,Petrol,Automatic,5,5,0,26500,19.16
+2022,Hyundai,Hyundai Bayon,1500,Korean,SUV/Crossover,0,1400,100,134,Naturally Aspirated,Petrol,Automatic,5,5,0,18800,19.16
+2022,Hyundai,Hyundai Accent,1481,Korean,Sedan,0,1600,125,156,Naturally Aspirated,Petrol,Automatic,4,5,1,16645,19.16
+2022,Peugeot,Peugeot 3008,1465,European,SUV/Crossover,0,1600,165,240,Turbo,Petrol,Automatic,5,5,0,29900,19.16
+2022,Citroen,Citroen C5 Aircross,1340,European,SUV/Crossover,0,1600,165,240,Turbo,Petrol,Automatic,5,5,0,29100,19.16
+2022,Renault,Renault Duster,1289,European,SUV/Crossover,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,5,5,0,18000,19.16
+2022,Golden Dragon,Golden Dragon MPV,1242,Chinese,Van/Microbus,1,2200,102,193,Naturally Aspirated,Petrol,Manual,4,14,1,16800,19.16
+2022,Toyota,Toyota Fortuner,1200,Japanese,SUV/Crossover,0,2700,163,245,Naturally Aspirated,Petrol,Automatic,5,7,1,34800,19.16
+2022,Opel,Opel Mokka,1048,European,SUV/Crossover,0,1200,130,230,Turbo,Petrol,Automatic,5,5,0,24200,19.16
+2022,Mitsubishi,Mitsubishi Xpander,1032,Japanese,MPV,0,1500,104,141,Naturally Aspirated,Petrol,Automatic,5,7,0,18500,19.16
+2022,Opel,Opel Crossland X,980,European,SUV/Crossover,0,1200,110,205,Turbo,Petrol,Automatic,5,5,0,21800,19.16
+2022,Suzuki,Suzuki S-Presso,862,Japanese,Hatchback,0,1000,67,90,Naturally Aspirated,Petrol,Manual,5,4,0,8200,19.16
+2022,Renault,Renault Logan,844,European,Sedan,0,1600,90,128,Naturally Aspirated,Petrol,Manual,4,5,0,13200,19.16
+2022,Opel,Opel Corsa,824,European,Hatchback,0,1200,130,230,Turbo,Petrol,Automatic,5,5,0,19500,19.16
+2022,Haval,Haval H6,819,Chinese,SUV/Crossover,0,1500,152,233,Turbo,Petrol,Automatic,5,5,0,21500,19.16
+2022,Citroen,Citroen C-Elysee,798,European,Sedan,0,1600,115,150,Naturally Aspirated,Petrol,Automatic,4,5,0,16100,19.16
+2022,Hyundai,Hyundai i20,755,Korean,Hatchback,0,1400,99,134,Naturally Aspirated,Petrol,Automatic,5,5,0,17200,19.16
+2022,Peugeot,Peugeot 301,731,European,Sedan,0,1600,115,150,Naturally Aspirated,Petrol,Automatic,4,5,0,16100,19.16
+2022,Jeep,Jeep Renegade,661,American,SUV/Crossover,0,1400,140,230,Turbo,Petrol,Automatic,5,5,0,24195,19.16
+2022,Suzuki,Suzuki Ertiga,657,Japanese,MPV,0,1500,103,138,Naturally Aspirated,Petrol,Automatic,5,7,0,15800,19.16
+2023,Nissan,Nissan Sunny,11443,Japanese,Sedan,0,1500,108,134,Naturally Aspirated,Petrol,Automatic,4,5,1,15730,30.63
+2023,Chevrolet,Chevrolet T-Series,6354,American,Pickup,1,2500,79,176,Naturally Aspirated,Diesel,Manual,2,2,1,20600,30.63
+2023,Hyundai,Hyundai Accent,4387,Korean,Sedan,0,1600,125,156,Naturally Aspirated,Petrol,Automatic,4,5,1,16900,30.63
+2023,BYD,BYD F3,3982,Chinese,Sedan,0,1500,108,145,Naturally Aspirated,Petrol,Manual,4,5,1,11200,30.63
+2023,Chery,Chery Tiggo 7,3630,Chinese,SUV/Crossover,0,1500,145,210,Turbo,Petrol,Automatic,5,5,1,16700,30.63
+2023,Kia,Kia Sportage,3142,Korean,SUV/Crossover,0,1600,180,265,Turbo,Petrol,Automatic,5,5,0,25990,30.63
+2023,Chery,Chery Tiggo (T11),3047,Chinese,SUV/Crossover,0,1600,126,160,Naturally Aspirated,Petrol,Automatic,5,5,1,14200,30.63
+2023,Chevrolet,Chevrolet N-Series,2796,American,Truck/Bus,1,4300,115,285,Naturally Aspirated,Diesel,Manual,2,3,1,30800,30.63
+2023,Toyota,Toyota Corolla,2770,Japanese,Sedan,0,1600,121,154,Naturally Aspirated,Petrol,Automatic,4,5,0,21550,30.63
+2023,Renault,Renault Megane,2540,European,Sedan,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,4,5,0,22500,30.63
+2023,Chery,Chery Arrizo 5,2372,Chinese,Sedan,0,1500,114,141,Naturally Aspirated,Petrol,Automatic,4,5,1,12100,30.63
+2023,MG,MG ZS,2268,Chinese,SUV/Crossover,0,1500,112,150,Naturally Aspirated,Petrol,Automatic,5,5,0,15900,30.63
+2023,MG,MG RX5,1934,Chinese,SUV/Crossover,0,1500,171,275,Turbo,Petrol,Automatic,5,5,0,19200,30.63
+2023,Toyota,Toyota HiAce,1678,Japanese,Van/Microbus,1,2500,102,260,Turbo,Diesel,Manual,4,14,0,34200,30.63
+2023,Nissan,Nissan Sentra,1488,Japanese,Sedan,0,1600,113,154,Naturally Aspirated,Petrol,Automatic,4,5,1,19950,30.63
+2023,Toyota,Toyota Hilux,1340,Japanese,Pickup,1,2400,147,400,Turbo,Diesel,Manual,2,2,0,26500,30.63
+2023,Renault,Renault Duster,1220,European,SUV/Crossover,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,5,5,0,18500,30.63
+2023,MG,MG 5,1176,Chinese,Sedan,0,1500,112,150,Naturally Aspirated,Petrol,Automatic,4,5,0,13400,30.63
+2023,Citroen,Citroen C5 Aircross,1173,European,SUV/Crossover,0,1600,165,240,Turbo,Petrol,Automatic,5,5,0,29800,30.63
+2023,Chery,Chery Tiggo 8,1160,Chinese,SUV/Crossover,0,1500,145,210,Turbo,Petrol,Automatic,5,7,1,19600,30.63
+2023,Kia,Kia XCeed,1097,Korean,SUV/Crossover,0,1500,160,253,Turbo,Petrol,Automatic,5,5,0,24500,30.63
+2023,Golden Dragon,Golden Dragon MPV,1067,Chinese,Van/Microbus,1,2200,102,193,Naturally Aspirated,Petrol,Manual,4,14,1,17100,30.63
+2023,Toyota,Toyota Fortuner,1058,Japanese,SUV/Crossover,0,2700,163,245,Naturally Aspirated,Petrol,Automatic,5,7,1,35500,30.63
+2023,JMC,JMC Boarding,967,Chinese,Pickup,1,2800,92,210,Turbo,Diesel,Manual,2,2,1,14800,30.63
+2023,Suzuki,Suzuki Swift,934,Japanese,Hatchback,0,1200,84,113,Naturally Aspirated,Petrol,Automatic,5,5,0,15100,30.63
+2023,Mitsubishi,Mitsubishi Xpander,841,Japanese,MPV,0,1500,104,141,Naturally Aspirated,Petrol,Automatic,5,7,0,18900,30.63
+2023,Subaru,Subaru XV,817,Japanese,SUV/Crossover,0,1600,114,150,Naturally Aspirated,Petrol,Automatic,5,5,0,23645,30.63
+2023,Peugeot,Peugeot 408,766,European,Sedan,0,1600,215,300,Turbo,Petrol,Automatic,5,5,0,32500,30.63
+2023,Opel,Opel Grandland X,758,European,SUV/Crossover,0,1600,163,240,Turbo,Petrol,Automatic,5,5,0,28900,30.63
+2023,Hyundai,Hyundai Avante,750,Korean,Sedan,0,1600,121,156,Naturally Aspirated,Petrol,Automatic,4,5,1,20650,30.63
+2023,Mitsubishi,Mitsubishi Eclipse Cross,728,Japanese,SUV/Crossover,0,1500,150,250,Turbo,Petrol,Automatic,5,5,0,25795,30.63
+2023,Fiat,Fiat Tipo,689,European,Sedan,0,1600,110,152,Naturally Aspirated,Petrol,Automatic,4,5,0,17500,30.63
+2023,Suzuki,Suzuki Ciaz,594,Japanese,Sedan,0,1500,104,138,Naturally Aspirated,Petrol,Automatic,4,5,0,15400,30.63
+2023,Chevrolet,Chevrolet N300,587,American,Van/Microbus,1,1200,85,108,Naturally Aspirated,Petrol,Manual,5,8,1,9950,30.63
+2023,Opel,Opel Mokka,556,European,SUV/Crossover,0,1200,130,230,Turbo,Petrol,Automatic,5,5,0,24900,30.63
+2023,Peugeot,Peugeot 3008,526,European,SUV/Crossover,0,1600,165,240,Turbo,Petrol,Automatic,5,5,0,30600,30.63
+2023,Suzuki,Suzuki Baleno,457,Japanese,Hatchback,0,1400,95,130,Naturally Aspirated,Petrol,Automatic,5,5,0,15500,30.63
+2023,Alfa Romeo,Alfa Romeo Stelvio,422,European,SUV/Crossover,0,2000,280,400,Turbo,Petrol,Automatic,5,5,0,46575,30.63
+2023,Nissan,Nissan Dualis,414,Japanese,SUV/Crossover,0,1300,148,250,Turbo,Petrol,Automatic,5,5,0,27200,30.63
+2023,Kia,Kia Cerato,382,Korean,Sedan,0,1600,130,157,Naturally Aspirated,Petrol,Automatic,4,5,0,19690,30.63
+2023,Opel,Opel Corsa,366,European,Hatchback,0,1200,130,230,Turbo,Petrol,Automatic,5,5,0,20200,30.63
+2023,Peugeot,Peugeot 2008,366,European,SUV/Crossover,0,1200,130,230,Turbo,Petrol,Automatic,5,5,0,24600,30.63
+2023,Foton,Foton View,353,Chinese,Van/Microbus,1,2200,102,193,Naturally Aspirated,Petrol,Manual,4,14,1,16800,30.63
+2023,Geely,Geely Coolray,332,Chinese,SUV/Crossover,0,1500,175,255,Turbo,Petrol,Automatic,5,5,0,17800,30.63
+2023,Suzuki,Suzuki DZire,321,Japanese,Sedan,0,1200,85,113,Naturally Aspirated,Petrol,Automatic,4,5,0,11800,30.63
+2023,Suzuki,Suzuki Ertiga,314,Japanese,MPV,0,1500,103,138,Naturally Aspirated,Petrol,Automatic,5,7,0,16200,30.63
+2023,Citroen,Citroen C-Elysee,292,European,Sedan,0,1600,115,150,Naturally Aspirated,Petrol,Automatic,4,5,0,16400,30.63
+2023,Suzuki,Suzuki S-Presso,291,Japanese,Hatchback,0,1000,67,90,Naturally Aspirated,Petrol,Manual,5,4,0,8400,30.63
+2023,Toyota,Toyota Land Cruiser,282,Japanese,SUV/Crossover,0,3500,409,650,Turbo,Petrol,Automatic,5,7,0,75000,30.63
+2023,Citroen,Citroen C4,260,European,SUV/Crossover,0,1200,155,240,Turbo,Petrol,Automatic,5,5,0,25500,30.63
+2024,Nissan,Nissan Sunny,12175,Japanese,Sedan,0,1500,108,134,Naturally Aspirated,Petrol,Automatic,4,5,1,16390,45.3
+2024,Chevrolet,Chevrolet T-Series,7313,American,Pickup,1,2500,79,176,Naturally Aspirated,Diesel,Manual,2,2,1,21000,45.3
+2024,Hyundai,Hyundai Accent,5516,Korean,Sedan,0,1600,125,156,Naturally Aspirated,Petrol,Automatic,4,5,1,17200,45.3
+2024,BYD,BYD F3,4785,Chinese,Sedan,0,1500,108,145,Naturally Aspirated,Petrol,Manual,4,5,1,11500,45.3
+2024,Toyota,Toyota Corolla,4742,Japanese,Sedan,0,1600,121,154,Naturally Aspirated,Petrol,Automatic,4,5,0,22050,45.3
+2024,Hyundai,Hyundai Avante,4730,Korean,Sedan,0,1600,121,156,Naturally Aspirated,Petrol,Automatic,4,5,1,21475,45.3
+2024,Chery,Chery Tiggo 7,4140,Chinese,SUV/Crossover,0,1500,145,210,Turbo,Petrol,Automatic,5,5,1,17200,45.3
+2024,Chevrolet,Chevrolet N-Series,3283,American,Truck/Bus,1,4300,115,285,Naturally Aspirated,Diesel,Manual,2,3,1,31500,45.3
+2024,Chery,Chery Tiggo 4,2994,Chinese,SUV/Crossover,0,1500,145,210,Turbo,Petrol,Automatic,5,5,0,14200,45.3
+2024,Chery,Chery Arrizo 5,2992,Chinese,Sedan,0,1500,114,141,Naturally Aspirated,Petrol,Automatic,4,5,1,12400,45.3
+2024,Chery,Chery Tiggo 8,2862,Chinese,SUV/Crossover,0,1500,145,210,Turbo,Petrol,Automatic,5,7,1,20200,45.3
+2024,Nissan,Nissan Sentra,2359,Japanese,Sedan,0,1600,113,154,Naturally Aspirated,Petrol,Automatic,4,5,1,20630,45.3
+2024,MG,MG ZS,2129,Chinese,SUV/Crossover,0,1500,112,150,Naturally Aspirated,Petrol,Automatic,5,5,0,16300,45.3
+2024,Kia,Kia Sportage,2091,Korean,SUV/Crossover,0,1600,180,265,Turbo,Petrol,Automatic,5,5,0,27090,45.3
+2024,Toyota,Toyota HiAce,1844,Japanese,Van/Microbus,1,2500,102,260,Turbo,Diesel,Manual,4,14,0,35000,45.3
+2024,MG,MG 5,1757,Chinese,Sedan,0,1500,112,150,Naturally Aspirated,Petrol,Automatic,4,5,0,13800,45.3
+2024,MG,MG RX5,1572,Chinese,SUV/Crossover,0,1500,171,275,Turbo,Petrol,Automatic,5,5,0,19800,45.3
+2024,Golden Dragon,Golden Dragon MPV,1394,Chinese,Van/Microbus,1,2200,102,193,Naturally Aspirated,Petrol,Manual,4,14,1,17500,45.3
+2024,Fiat,Fiat Tipo,1336,European,Sedan,0,1600,110,152,Naturally Aspirated,Petrol,Automatic,4,5,0,18000,45.3
+2024,Chevrolet,Chevrolet N300,1260,American,Van/Microbus,1,1200,85,108,Naturally Aspirated,Petrol,Manual,5,8,1,10200,45.3
+2024,Hyundai,Hyundai Tucson,1238,Korean,SUV/Crossover,0,1600,180,265,Turbo,Petrol,Automatic,5,5,0,27250,45.3
+2024,Nissan,Nissan Dualis,1080,Japanese,SUV/Crossover,0,1300,148,250,Turbo,Petrol,Automatic,5,5,0,28000,45.3
+2024,Toyota,Toyota Hilux,1074,Japanese,Pickup,1,2400,147,400,Turbo,Diesel,Manual,2,2,0,27200,45.3
+2024,Mitsubishi,Mitsubishi Xpander,953,Japanese,MPV,0,1500,104,141,Naturally Aspirated,Petrol,Automatic,5,7,0,19300,45.3
+2024,Kia,Kia XCeed,908,Korean,SUV/Crossover,0,1500,160,253,Turbo,Petrol,Automatic,5,5,0,25200,45.3
+2024,MG,MG HS,707,Chinese,SUV/Crossover,0,1500,169,250,Turbo,Petrol,Automatic,5,5,0,22500,45.3
+2024,Peugeot,Peugeot 408,701,European,Sedan,0,1600,215,300,Turbo,Petrol,Automatic,5,5,0,33500,45.3
+2024,Toyota,Toyota Fortuner,697,Japanese,SUV/Crossover,0,2700,163,245,Naturally Aspirated,Petrol,Automatic,5,7,1,36200,45.3
+2024,Chery,Chery Tiggo (T11),693,Chinese,SUV/Crossover,0,1600,126,160,Naturally Aspirated,Petrol,Automatic,5,5,1,14500,45.3
+2024,JMC,JMC Boarding,679,Chinese,Pickup,1,2800,92,210,Turbo,Diesel,Manual,2,2,1,15200,45.3
+2024,Opel,Opel Grandland X,626,European,SUV/Crossover,0,1600,163,240,Turbo,Petrol,Automatic,5,5,0,29600,45.3
+2024,Suzuki,Suzuki Baleno,595,Japanese,Hatchback,0,1400,95,130,Naturally Aspirated,Petrol,Automatic,5,5,0,15900,45.3
+2024,Peugeot,Peugeot 3008,572,European,SUV/Crossover,0,1600,165,240,Turbo,Petrol,Automatic,5,5,0,31500,45.3
+2024,Opel,Opel Mokka,562,European,SUV/Crossover,0,1200,130,230,Turbo,Petrol,Automatic,5,5,0,25600,45.3
+2024,Toyota,Toyota Land Cruiser,552,Japanese,SUV/Crossover,0,3500,409,650,Turbo,Petrol,Automatic,5,7,0,76500,45.3
+2024,Mitsubishi,Mitsubishi Eclipse Cross,551,Japanese,SUV/Crossover,0,1500,150,250,Turbo,Petrol,Automatic,5,5,0,26345,45.3
+2024,Haval,Haval H6,548,Chinese,SUV/Crossover,0,1500,152,233,Turbo,Petrol,Automatic,5,5,0,22500,45.3
+2024,BAIC,BAIC X55,521,Chinese,SUV/Crossover,0,1500,185,305,Turbo,Petrol,Automatic,5,5,0,19500,45.3
+2024,Chevrolet,Chevrolet Captiva,469,American,SUV/Crossover,0,1500,148,255,Turbo,Petrol,Automatic,5,7,0,19200,45.3
+2024,Citroen,Citroen C5 Aircross,460,European,SUV/Crossover,0,1600,165,240,Turbo,Petrol,Automatic,5,5,0,30500,45.3
+2024,ChangAn,ChangAn CS55,449,Chinese,SUV/Crossover,0,1500,185,300,Turbo,Petrol,Automatic,5,5,0,17800,45.3
+2024,Renault,Renault Megane,429,European,Sedan,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,4,5,0,23000,45.3
+2024,Suzuki,Suzuki Swift,359,Japanese,Hatchback,0,1200,84,113,Naturally Aspirated,Petrol,Automatic,5,5,0,15500,45.3
+2024,Renault,Renault Duster,346,European,SUV/Crossover,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,5,5,0,19000,45.3
+2024,MG,MG 6,299,Chinese,Sedan,0,1500,169,250,Turbo,Petrol,Automatic,4,5,0,18100,45.3
+2024,Foton,Foton View,281,Chinese,Van/Microbus,1,2200,102,193,Naturally Aspirated,Petrol,Manual,4,14,1,17200,45.3
+2024,Nissan,Nissan Juke,252,Japanese,SUV/Crossover,0,1000,115,200,Turbo,Petrol,Automatic,5,5,0,23500,45.3
+2024,Haval,Haval Jolion,250,Chinese,SUV/Crossover,0,1500,147,220,Turbo,Petrol,Automatic,5,5,0,18500,45.3
+2024,Ford,Ford Focus,246,American,Sedan,0,1600,125,159,Naturally Aspirated,Petrol,Automatic,4,5,0,24500,45.3
+2024,Suzuki,Suzuki Ciaz,244,Japanese,Sedan,0,1500,104,138,Naturally Aspirated,Petrol,Automatic,4,5,0,15700,45.3
+2025,Nissan,Nissan Sunny,15072,Japanese,Sedan,0,1500,108,134,Naturally Aspirated,Petrol,Automatic,4,5,1,16390,49.2
+2025,Chevrolet,Chevrolet T-Series,13864,American,Pickup,1,2500,79,176,Naturally Aspirated,Diesel,Manual,2,2,1,21000,49.2
+2025,Hyundai,Hyundai Avante,9533,Korean,Sedan,0,1600,128,155,Naturally Aspirated,Petrol,Automatic,4,5,1,21475,49.2
+2025,Chevrolet,Chevrolet N-Series,5866,American,Truck/Bus,1,4300,115,285,Naturally Aspirated,Diesel,Manual,2,3,1,31500,49.2
+2025,Chevrolet,Chevrolet Optra,5324,American,Sedan,0,1500,98,140,Naturally Aspirated,Petrol,Automatic,4,5,1,14500,49.2
+2025,MG,MG ZS,5265,Chinese,SUV/Crossover,0,1500,112,150,Naturally Aspirated,Petrol,Automatic,5,5,0,16300,49.2
+2025,Chery,Chery Tiggo 4,5124,Chinese,SUV/Crossover,0,1500,145,210,Turbo,Petrol,Automatic,5,5,0,14200,49.2
+2025,Chery,Chery Arrizo 5,5076,Chinese,Sedan,0,1500,114,141,Naturally Aspirated,Petrol,Automatic,4,5,1,12400,49.2
+2025,MG,MG 5,4886,Chinese,Sedan,0,1500,112,150,Naturally Aspirated,Petrol,Automatic,4,5,0,13800,49.2
+2025,Chery,Chery Tiggo 7,4554,Chinese,SUV/Crossover,0,1500,145,210,Turbo,Petrol,Automatic,5,5,1,17200,49.2
+2025,Toyota,Toyota Corolla,4301,Japanese,Sedan,0,1600,121,154,Naturally Aspirated,Petrol,Automatic,4,5,0,22050,49.2
+2025,Nissan,Nissan Sentra,4104,Japanese,Sedan,0,1600,113,154,Naturally Aspirated,Petrol,Automatic,4,5,1,20630,49.2
+2025,Kia,Kia Sportage,3786,Korean,SUV/Crossover,0,1600,180,265,Turbo,Petrol,Automatic,5,5,0,27090,49.2
+2025,Hyundai,Hyundai Accent,3721,Korean,Sedan,0,1600,125,156,Naturally Aspirated,Petrol,Automatic,4,5,1,17200,49.2
+2025,Hyundai,Hyundai Tucson,3638,Korean,SUV/Crossover,0,1600,180,265,Turbo,Petrol,Automatic,5,5,0,27250,49.2
+2025,King Long,King Long SXQ6500,3246,Chinese,Van/Microbus,1,2200,102,193,Naturally Aspirated,Petrol,Manual,4,14,0,14000,49.2
+2025,BAIC,BAIC U5 Plus,3210,Chinese,Sedan,0,1500,111,142,Naturally Aspirated,Petrol,Automatic,4,5,0,14500,49.2
+2025,Chery,Chery Tiggo 8,2690,Chinese,SUV/Crossover,0,1600,197,290,Turbo,Petrol,Automatic,5,7,1,20200,49.2
+2025,ChangAn,ChangAn CS55,2539,Chinese,SUV/Crossover,0,1500,185,300,Turbo,Petrol,Automatic,5,5,0,17800,49.2
+2025,Golden Dragon,Golden Dragon MPV,2274,Chinese,Van/Microbus,1,2200,102,193,Naturally Aspirated,Petrol,Manual,4,14,1,17500,49.2
+2025,MG,MG One,2260,Chinese,SUV/Crossover,0,1500,181,285,Turbo,Petrol,Automatic,5,5,0,20500,49.2
+2025,Nissan,Nissan Dualis,2232,Japanese,SUV/Crossover,0,1300,148,250,Turbo,Petrol,Automatic,5,5,0,28000,49.2
+2025,Fiat,Fiat Tipo,2119,European,Sedan,0,1600,110,152,Naturally Aspirated,Petrol,Automatic,4,5,0,18000,49.2
+2025,Opel,Opel Grandland X,1925,European,SUV/Crossover,0,1600,180,300,Turbo,Petrol,Automatic,5,5,0,29600,49.2
+2025,Fiat,Fiat 500X,1886,European,SUV/Crossover,0,1400,140,230,Turbo,Petrol,Automatic,5,5,0,22500,49.2
+2025,BYD,BYD F3,1816,Chinese,Sedan,0,1500,108,145,Naturally Aspirated,Petrol,Manual,4,5,1,11500,49.2
+2025,Toyota,Toyota HiAce,1766,Japanese,Van/Microbus,1,2800,154,420,Turbo,Diesel,Manual,4,14,0,35000,49.2
+2025,Peugeot,Peugeot 3008,1699,European,SUV/Crossover,0,1600,165,240,Turbo,Petrol,Automatic,5,5,0,31500,49.2
+2025,Renault,Renault Duster,1648,European,SUV/Crossover,0,1300,150,250,Turbo,Petrol,Automatic,5,5,0,19000,49.2
+2025,MG,MG RX5,1625,Chinese,SUV/Crossover,0,1500,171,275,Turbo,Petrol,Automatic,5,5,0,19800,49.2
+2025,MG,MG 7,1616,Chinese,Sedan,0,1500,185,300,Turbo,Petrol,Automatic,4,5,0,23800,49.2
+2025,Renault,Renault Taliant,1511,European,Sedan,0,1000,100,140,Turbo,Petrol,Automatic,4,5,0,14200,49.2
+2025,BAIC,BAIC BJ30,1509,Chinese,SUV/Crossover,0,1500,185,280,Turbo,Petrol,Automatic,5,5,0,23500,49.2
+2025,Toyota,Toyota Fortuner,1505,Japanese,SUV/Crossover,0,2700,163,245,Naturally Aspirated,Petrol,Automatic,5,7,1,36200,49.2
+2025,Citroen,Citroen C5 Aircross,1488,European,SUV/Crossover,0,1600,165,240,Turbo,Petrol,Automatic,5,5,0,30500,49.2
+2025,Suzuki,Suzuki Swift,1484,Japanese,Hatchback,0,1200,84,113,Naturally Aspirated,Petrol,Automatic,5,5,0,15500,49.2
+2025,Renault,Renault Kardian,1374,European,SUV/Crossover,0,1000,100,142,Turbo,Petrol,Automatic,5,5,0,16200,49.2
+2025,Toyota,Toyota Hilux,1312,Japanese,Pickup,1,2400,147,400,Turbo,Diesel,Manual,2,2,0,27200,49.2
+2025,Renault,Renault Austral,1244,European,SUV/Crossover,0,1300,150,250,Turbo,Petrol,Automatic,5,5,0,28500,49.2
+2025,Foton,Foton View,1222,Chinese,Van/Microbus,1,2200,102,193,Naturally Aspirated,Petrol,Manual,4,14,1,17200,49.2
+2025,Geely,Geely Emgrand,1186,Chinese,Sedan,0,1500,121,152,Naturally Aspirated,Petrol,Automatic,4,5,1,14800,49.2
+2025,BAIC,BAIC X55,1153,Chinese,SUV/Crossover,0,1500,185,305,Turbo,Petrol,Automatic,5,5,0,19500,49.2
+2025,Kia,Kia XCeed,1086,Korean,SUV/Crossover,0,1500,160,253,Turbo,Petrol,Automatic,5,5,0,25200,49.2
+2025,JMC,JMC Boarding,1083,Chinese,Pickup,1,2800,92,210,Turbo,Diesel,Manual,2,2,1,15200,49.2
+2025,Mitsubishi,Mitsubishi Xpander,1066,Japanese,MPV,0,1500,104,141,Naturally Aspirated,Petrol,Automatic,5,7,0,19300,49.2
+2025,Renault,Renault Megane,1050,European,Sedan,0,1600,115,156,Naturally Aspirated,Petrol,Automatic,4,5,0,23000,49.2
+2025,Citroen,Citroen C4X,945,European,SUV/Crossover,0,1200,130,230,Turbo,Petrol,Automatic,4,5,1,23200,49.2
+2025,Mercedes-Benz,Mercedes-Benz Actros,917,European,Truck/Bus,1,12800,420,2100,Turbo,Diesel,Automatic,2,2,1,95000,49.2
+2025,Nissan,Nissan Juke,879,Japanese,SUV/Crossover,0,1000,115,200,Turbo,Petrol,Automatic,5,5,0,23500,49.2
+2025,Mitsubishi,Mitsubishi GB Cruiser,871,Japanese,Truck/Bus,1,4900,180,530,Turbo,Diesel,Manual,2,33,1,52000,49.2
+2026,Nissan,Nissan Sunny,18562,Japanese,Sedan,0,1500,108,134,Naturally Aspirated,Petrol,Automatic,4,5,1,16390,51.2
+2026,Chevrolet,Chevrolet T-Series,14454,American,Pickup,1,2500,79,176,Naturally Aspirated,Diesel,Manual,2,2,1,21000,51.2
+2026,MG,MG ZS,7303,Chinese,SUV/Crossover,0,1500,112,150,Naturally Aspirated,Petrol,Automatic,5,5,0,16300,51.2
+2026,Chevrolet,Chevrolet N-Series,7082,American,Truck/Bus,1,4300,115,285,Naturally Aspirated,Diesel,Manual,2,3,1,31500,51.2
+2026,Hyundai,Hyundai Avante,6473,Korean,Sedan,0,1600,128,155,Naturally Aspirated,Petrol,Automatic,4,5,1,21475,51.2
+2026,Chery,Chery Tiggo 4,6114,Chinese,SUV/Crossover,0,1500,145,210,Turbo,Petrol,Automatic,5,5,0,14200,51.2
+2026,Toyota,Toyota Corolla,5782,Japanese,Sedan,0,1600,121,154,Naturally Aspirated,Petrol,Automatic,4,5,0,22050,51.2
+2026,Soueast,Soueast S05,5502,Chinese,SUV/Crossover,0,1500,156,230,Turbo,Petrol,Automatic,5,5,0,17500,51.2
+2026,Chery,Chery Arrizo 5,5498,Chinese,Sedan,0,1500,114,141,Naturally Aspirated,Petrol,Automatic,4,5,1,12400,51.2
+2026,King Long,King Long SXQ6500,5421,Chinese,Van/Microbus,1,2200,102,193,Naturally Aspirated,Petrol,Manual,4,14,0,14000,51.2
+2026,ChangAn,ChangAn CS55,5381,Chinese,SUV/Crossover,0,1500,185,300,Turbo,Petrol,Automatic,5,5,0,17800,51.2
+2026,Nissan,Nissan Sentra,5173,Japanese,Sedan,0,1600,113,154,Naturally Aspirated,Petrol,Automatic,4,5,1,20630,51.2
+2026,Chery,Chery Tiggo 7,5049,Chinese,SUV/Crossover,0,1500,145,210,Turbo,Petrol,Automatic,5,5,1,17200,51.2
+2026,MG,MG 5,4959,Chinese,Sedan,0,1500,112,150,Naturally Aspirated,Petrol,Automatic,4,5,0,13800,51.2
+2026,Chevrolet,Chevrolet Optra,4758,American,Sedan,0,1500,98,140,Naturally Aspirated,Petrol,Automatic,4,5,1,14500,51.2
+2026,Golden Dragon,Golden Dragon MPV,4399,Chinese,Van/Microbus,1,2200,102,193,Naturally Aspirated,Petrol,Manual,4,14,1,17500,51.2
+2026,Hyundai,Hyundai Tucson,4080,Korean,SUV/Crossover,0,1600,180,265,Turbo,Petrol,Automatic,5,5,0,27250,51.2
+2026,MG,MG One,3859,Chinese,SUV/Crossover,0,1500,181,285,Turbo,Petrol,Automatic,5,5,0,20500,51.2
+2026,Toyota,Toyota HiAce,3652,Japanese,Van/Microbus,1,2800,154,420,Turbo,Diesel,Manual,4,14,0,35000,51.2
+2026,Hyundai,Hyundai Accent,3486,Korean,Sedan,0,1600,125,156,Naturally Aspirated,Petrol,Automatic,4,5,1,17200,51.2
+2026,Chery,Chery Tiggo 8,3430,Chinese,SUV/Crossover,0,1600,197,290,Turbo,Petrol,Automatic,5,7,1,20200,51.2
+2026,Nissan,Nissan Dualis,2974,Japanese,SUV/Crossover,0,1300,148,250,Turbo,Petrol,Automatic,5,5,0,28000,51.2
+2026,Toyota,Toyota Hilux,2891,Japanese,Pickup,1,2400,147,400,Turbo,Diesel,Manual,2,2,0,27200,51.2
+2026,MG,MG RX5,2739,Chinese,SUV/Crossover,0,1500,171,275,Turbo,Petrol,Automatic,5,5,0,19800,51.2
+2026,BAIC,BAIC U5 Plus,2711,Chinese,Sedan,0,1500,111,142,Naturally Aspirated,Petrol,Automatic,4,5,0,14500,51.2
+2026,Kia,Kia Sportage,2614,Korean,SUV/Crossover,0,1600,180,265,Turbo,Petrol,Automatic,5,5,0,27090,51.2
+2026,ChangAn,ChangAn Uni-T,2545,Chinese,SUV/Crossover,0,1500,177,300,Turbo,Petrol,Automatic,5,5,0,21200,51.2
+2026,MG,MG 7,2434,Chinese,Sedan,0,1500,185,300,Turbo,Petrol,Automatic,4,5,0,23800,51.2
+2026,Geely,Geely Emgrand,2324,Chinese,Sedan,0,1500,121,152,Naturally Aspirated,Petrol,Automatic,4,5,1,14800,51.2
+2026,Foton,Foton View,2241,Chinese,Van/Microbus,1,2200,102,193,Naturally Aspirated,Petrol,Manual,4,14,1,17200,51.2
+2026,Renault,Renault Taliant,2130,European,Sedan,0,1000,100,140,Turbo,Petrol,Automatic,4,5,0,14200,51.2
+2026,BAIC,BAIC BJ30,1923,Chinese,SUV/Crossover,0,1500,185,280,Turbo,Petrol,Automatic,5,5,0,23500,51.2
+2026,JMC,JMC Boarding,1867,Chinese,Pickup,1,2800,92,210,Turbo,Diesel,Manual,2,2,1,15200,51.2
+2026,Renault,Renault Kardian,1784,European,SUV/Crossover,0,1000,100,142,Turbo,Petrol,Automatic,5,5,0,16200,51.2
+2026,Toyota,Toyota Fortuner,1715,Japanese,SUV/Crossover,0,2700,163,245,Naturally Aspirated,Petrol,Automatic,5,7,1,36200,51.2
+2026,Geely,Geely Coolray,1632,Chinese,SUV/Crossover,0,1500,172,290,Turbo,Petrol,Automatic,5,5,0,17800,51.2
+2026,Fiat,Fiat Tipo,1549,European,Sedan,0,1600,110,152,Naturally Aspirated,Petrol,Automatic,4,5,0,18000,51.2
+2026,Peugeot,Peugeot 3008,1494,European,SUV/Crossover,0,1600,165,240,Turbo,Petrol,Automatic,5,5,0,31500,51.2
+2026,Renault,Renault Austral,1439,European,SUV/Crossover,0,1300,150,250,Turbo,Petrol,Automatic,5,5,0,28500,51.2
+2026,BYD,BYD Song Plus,1369,Chinese,SUV/Crossover,0,1500,197,325,Naturally Aspirated,Hybrid,Automatic,5,5,0,24800,51.2
+2026,Citroen,Citroen C4X,1314,European,SUV/Crossover,0,1200,130,230,Turbo,Petrol,Automatic,4,5,1,23200,51.2
+2026,Opel,Opel Grandland X,1259,European,SUV/Crossover,0,1600,180,300,Turbo,Petrol,Automatic,5,5,0,29600,51.2
+2026,Mitsubishi,Mitsubishi Xpander,1217,Japanese,MPV,0,1500,104,141,Naturally Aspirated,Petrol,Automatic,5,7,0,19300,51.2
+2026,Suzuki,Suzuki Swift,1162,Japanese,Hatchback,0,1200,84,113,Naturally Aspirated,Petrol,Automatic,5,5,0,15500,51.2
+2026,Renault,Renault Duster,1120,European,SUV/Crossover,0,1300,150,250,Turbo,Petrol,Automatic,5,5,0,19000,51.2
+2026,Mercedes-Benz,Mercedes-Benz Actros,1093,European,Truck/Bus,1,12800,420,2100,Turbo,Diesel,Automatic,2,2,1,95000,51.2
+2026,BAIC,BAIC X55,1046,Chinese,SUV/Crossover,0,1500,185,305,Turbo,Petrol,Automatic,5,5,0,19500,51.2
+2026,Mitsubishi,Mitsubishi GB Cruiser,1024,Japanese,Truck/Bus,1,4900,180,530,Turbo,Diesel,Manual,2,33,1,52000,51.2
+2026,Citroen,Citroen C5 Aircross,982,European,SUV/Crossover,0,1600,165,240,Turbo,Petrol,Automatic,5,5,0,30500,51.2
+2026,Kia,Kia XCeed,941,Korean,SUV/Crossover,0,1500,160,253,Turbo,Petrol,Automatic,5,5,0,25200,51.2
